@@ -1,0 +1,52 @@
+state_abbr,race_2026,rcv,county_rows,counties_matched,counties_in_state,state_total,dropped_counties,no_democrat,source_note,needs_manual
+AL,senate,False,0,0,67,True,,False,,True
+AK,senate,True,0,0,30,True,,False,"unmatched county names: District 1, District 10, District 11, District 12, District 13, District 14, District 15, District 16, District 17, District 18, District 19, District 2, District 20, District ",True
+AZ,governor,False,0,0,15,False,,False,,True
+AR,senate,False,225,75,75,True,,False,,False
+CA,governor,False,0,0,58,True,,False,,True
+CO,senate,False,384,64,64,True,,False,,False
+CT,governor,False,0,0,9,False,,False,,True
+DE,senate,False,0,0,3,True,,False,,True
+DC,house_contested,False,0,0,1,False,,,no file in pushbuild repo,True
+FL,senate,False,201,67,67,True,,False,,False
+GA,senate,False,318,159,159,True,,False,,False
+HI,governor,False,0,0,5,False,,,no file in pushbuild repo,True
+ID,senate,False,176,44,44,True,,True,,False
+IL,senate,False,0,0,102,False,,False,,True
+IN,house_contested,False,283,92,92,True,,False,,False
+IA,senate,False,396,99,99,True,,False,,False
+KS,senate,False,8,2,105,False,,False,,True
+KY,senate,False,0,0,120,False,,,no file in pushbuild repo,True
+LA,senate,False,128,64,64,True,,False,,False
+ME,senate,True,0,0,16,False,,,no file in pushbuild repo,True
+MD,governor,False,0,0,24,False,,False,,True
+MA,senate,False,0,0,14,False,,False,,True
+MI,senate,False,13,2,83,False,,False,,True
+MN,senate,False,435,87,87,True,,False,,False
+MS,senate,False,0,0,82,False,,,no file in pushbuild repo,True
+MO,house_contested,False,532,113,115,True,29047;29095,False,,True
+MT,senate,False,0,0,56,False,,,no file in pushbuild repo,True
+NE,senate,False,0,0,93,True,,False,,True
+NV,governor,False,0,0,17,False,,False,,True
+NH,senate,False,0,0,10,False,,,no file in pushbuild repo,True
+NJ,senate,False,31,4,21,False,,False,,True
+NM,senate,False,0,0,33,True,,False,,True
+NY,governor,False,0,0,62,False,,False,,True
+NC,senate,False,400,100,100,True,,False,,False
+ND,house_contested,False,0,0,53,False,,,no file in pushbuild repo,True
+OH,senate,False,616,88,88,True,,False,,False
+OK,senate,False,0,0,77,True,,False,,True
+OR,senate,False,0,0,36,False,,,no file in pushbuild repo,True
+PA,governor,False,201,67,67,True,,False,,False
+RI,senate,False,0,0,5,False,,False,,True
+SC,senate,False,230,46,46,True,,False,,False
+SD,senate,False,0,0,66,True,,True,,True
+TN,senate,False,0,0,95,False,,,no file in pushbuild repo,True
+TX,senate,False,1778,254,254,True,,False,,False
+UT,house_contested,False,0,0,29,False,,False,,True
+VT,governor,False,0,0,14,True,,False,,True
+VA,senate,False,399,133,133,True,,False,,False
+WA,house_contested,False,150,39,39,True,,False,,False
+WV,senate,False,0,0,55,False,,,no file in pushbuild repo,True
+WI,governor,False,0,0,72,False,,False,,True
+WY,senate,False,0,0,23,False,,False,,True

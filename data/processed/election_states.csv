@@ -1,0 +1,127 @@
+year,state_abbr,race,dem_votes,rep_votes,total_votes,source,notes
+2022,AK,senate,27145,232532,261705,"MEDSL 2022-elections-official (precinct, aggregated)","ranked-choice state, first-round votes"
+2022,AL,senate,436746,942154,1414238,"MEDSL 2022-elections-official (precinct, aggregated)",
+2022,AR,senate,277906,590508,897030,"MEDSL 2022-elections-official (precinct, aggregated)",
+2022,AZ,senate,1321928,1196308,2575762,"MEDSL 2022-elections-official (precinct, aggregated)",
+2022,CA,senate,6621621,4222029,10843650,CA Secretary of State SOV 2022,sum of counties
+2022,CO,senate,1397170,1031693,2500201,"MEDSL 2022-elections-official (precinct, aggregated)",
+2022,CT,senate,723863,535943,1259886,"MEDSL 2022-elections-official (precinct, aggregated)",
+2022,DE,house_contested,178416,138201,321649,"MEDSL 2022-elections-official (precinct, aggregated)",1 of 1 districts contested by both D and R
+2022,FL,senate,3201522,4474846,7761093,"MEDSL 2022-elections-official (precinct, aggregated)",
+2022,GA,senate,1946117,1908442,3935924,"MEDSL 2022-elections-official (precinct, aggregated)",
+2022,HI,senate,290894,106358,408517,"MEDSL 2022-elections-official (precinct, aggregated)",
+2022,IA,senate,533330,681501,1216646,"MEDSL 2022-elections-official (precinct, aggregated)",
+2022,ID,senate,169388,357111,588918,"MEDSL 2022-elections-official (precinct, aggregated)",
+2022,IL,senate,2329136,1701055,4100287,"MEDSL 2022-elections-official (precinct, aggregated)",
+2022,KS,senate,372211,602971,1004948,"MEDSL 2022-elections-official (precinct, aggregated)",
+2022,KY,senate,564231,913257,1477622,"MEDSL 2022-elections-official (precinct, aggregated)",
+2022,LA,senate,481065,876843,1383290,"MEDSL 2022-elections-official (precinct, aggregated)",
+2022,MA,governor,1584403,859343,2485796,"MEDSL 2022-elections-official (precinct, aggregated)",
+2022,MD,senate,1317231,682293,2002336,"MEDSL 2022-elections-official (precinct, aggregated)",
+2022,ME,governor,375332,287087,674981,"MEDSL 2022-elections-official (precinct, aggregated)","ranked-choice state, first-round votes"
+2022,MI,governor,2430505,1960635,4461972,OpenElections MI 2022,sum of counties
+2022,MN,governor,1312349,1119941,2510661,"MEDSL 2022-elections-official (precinct, aggregated)",
+2022,MO,senate,872346,1146224,2068008,"MEDSL 2022-elections-official (precinct, aggregated)",
+2022,MS,house_contested,251202,454330,709241,"MEDSL 2022-elections-official (precinct, aggregated)",4 of 4 districts contested by both D and R
+2022,MT,house_contested,158745,245081,463632,"MEDSL 2022-elections-official (precinct, aggregated)",2 of 2 districts contested by both D and R
+2022,NC,senate,1783875,1905603,3773555,"MEDSL 2022-elections-official (precinct, aggregated)",
+2022,ND,senate,59995,135474,240140,"MEDSL 2022-elections-official (precinct, aggregated)",
+2022,NE,governor,242006,398334,666795,"MEDSL 2022-elections-official (precinct, aggregated)",
+2022,NH,senate,332193,275928,620975,"MEDSL 2022-elections-official (precinct, aggregated)",
+2022,NJ,house_contested,1416366,1160253,2609652,"MEDSL 2022-elections-official (precinct, aggregated)",12 of 12 districts contested by both D and R
+2022,NM,governor,370125,324665,709514,"MEDSL 2022-elections-official (precinct, aggregated)",
+2022,NV,senate,498188,490159,1020481,"MEDSL 2022-elections-official (precinct, aggregated)",
+2022,NY,senate,3322583,2505946,5869430,"MEDSL 2022-elections-official (precinct, aggregated)",
+2022,OH,senate,1939489,2192114,4133342,"MEDSL 2022-elections-official (precinct, aggregated)",
+2022,OK,senate,369370,739960,1150732,"MEDSL 2022-elections-official (precinct, aggregated)",regular-term race used; special excluded
+2022,OR,senate,1076424,788985,1927926,"MEDSL 2022-elections-official (precinct, aggregated)",
+2022,PA,senate,2750317,2487091,5366638,"MEDSL 2022-elections-official (precinct, aggregated)",
+2022,RI,governor,207166,139001,357670,"MEDSL 2022-elections-official (precinct, aggregated)",
+2022,SC,senate,627616,1066274,1695702,"MEDSL 2022-elections-official (precinct, aggregated)",
+2022,SD,senate,91007,242316,348020,"MEDSL 2022-elections-official (precinct, aggregated)",
+2022,TN,governor,572818,1129390,1739882,OpenElections TN 2022,sum of counties
+2022,TX,governor,3554772,4437097,8106768,"MEDSL 2022-elections-official (precinct, aggregated)",
+2022,UT,senate,459955,571830,1080977,"MEDSL 2022-elections-official (precinct, aggregated)",independent ['MCMULLIN'] counted as D
+2022,VA,house_contested,1572296,1461984,3047574,"MEDSL 2022-elections-official (precinct, aggregated)",11 of 11 districts contested by both D and R
+2022,VT,senate,196584,80507,291623,"MEDSL 2022-elections-official (precinct, aggregated)",
+2022,WA,senate,1741255,1297894,3045897,"MEDSL 2022-elections-official (precinct, aggregated)",
+2022,WI,senate,1310467,1337185,2652477,"MEDSL 2022-elections-official (precinct, aggregated)",
+2022,WV,house_contested,149706,312004,471967,"MEDSL 2022-elections-official (precinct, aggregated)",2 of 2 districts contested by both D and R
+2022,WY,governor,30686,143696,194000,"MEDSL 2022-elections-official (precinct, aggregated)",
+2024,AK,president,139690,184407,324097,tonmcg/US_County_Level_Election_Results_08-24,sum of counties
+2024,AL,president,772412,1462616,2256352,tonmcg/US_County_Level_Election_Results_08-24,sum of counties
+2024,AR,president,396905,759241,1182676,tonmcg/US_County_Level_Election_Results_08-24,sum of counties
+2024,AZ,president,1582860,1770242,3389319,tonmcg/US_County_Level_Election_Results_08-24,sum of counties
+2024,CA,president,9276179,6081697,15862536,tonmcg/US_County_Level_Election_Results_08-24,sum of counties
+2024,CO,president,1728159,1377441,3190873,tonmcg/US_County_Level_Election_Results_08-24,sum of counties
+2024,CT,president,992053,736918,1758429,tonmcg/US_County_Level_Election_Results_08-24,sum of counties
+2024,DC,president,294185,21076,325869,tonmcg/US_County_Level_Election_Results_08-24,sum of counties
+2024,DE,president,289758,214351,511697,tonmcg/US_County_Level_Election_Results_08-24,sum of counties
+2024,FL,president,4683038,6110125,10893547,tonmcg/US_County_Level_Election_Results_08-24,sum of counties
+2024,GA,president,2548017,2663117,5250047,tonmcg/US_County_Level_Election_Results_08-24,sum of counties
+2024,HI,president,313044,193661,516701,tonmcg/US_County_Level_Election_Results_08-24,sum of counties
+2024,IA,president,707278,927019,1656849,tonmcg/US_County_Level_Election_Results_08-24,sum of counties
+2024,ID,president,274972,605246,904812,tonmcg/US_County_Level_Election_Results_08-24,sum of counties
+2024,IL,president,3062863,2449079,5592368,tonmcg/US_County_Level_Election_Results_08-24,sum of counties
+2024,IN,president,1163603,1720347,2933700,tonmcg/US_County_Level_Election_Results_08-24,sum of counties
+2024,KS,president,544853,758802,1327591,tonmcg/US_County_Level_Election_Results_08-24,sum of counties
+2024,KY,president,704043,1337494,2073309,tonmcg/US_County_Level_Election_Results_08-24,sum of counties
+2024,LA,president,766870,1208505,2006975,tonmcg/US_County_Level_Election_Results_08-24,sum of counties
+2024,MA,president,2126545,1251308,3453437,tonmcg/US_County_Level_Election_Results_08-24,sum of counties
+2024,MD,president,1902577,1035550,3015650,tonmcg/US_County_Level_Election_Results_08-24,sum of counties
+2024,ME,president,435652,377977,831375,tonmcg/US_County_Level_Election_Results_08-24,sum of counties
+2024,MI,president,2736533,2816636,5662504,tonmcg/US_County_Level_Election_Results_08-24,sum of counties
+2024,MN,president,1656979,1519032,3240916,tonmcg/US_County_Level_Election_Results_08-24,sum of counties
+2024,MO,president,1200599,1751986,2993596,tonmcg/US_County_Level_Election_Results_08-24,sum of counties
+2024,MS,president,466668,747744,1228008,tonmcg/US_County_Level_Election_Results_08-24,sum of counties
+2024,MT,president,231906,352079,602963,tonmcg/US_County_Level_Election_Results_08-24,sum of counties
+2024,NC,president,2715375,2898423,5679647,tonmcg/US_County_Level_Election_Results_08-24,sum of counties
+2024,ND,president,112327,246505,365059,tonmcg/US_County_Level_Election_Results_08-24,sum of counties
+2024,NE,president,369995,564816,947159,tonmcg/US_County_Level_Election_Results_08-24,sum of counties
+2024,NH,president,418496,395578,822153,tonmcg/US_County_Level_Election_Results_08-24,sum of counties
+2024,NJ,president,2220713,1968215,4272725,tonmcg/US_County_Level_Election_Results_08-24,sum of counties
+2024,NM,president,478802,423391,923403,tonmcg/US_County_Level_Election_Results_08-24,sum of counties
+2024,NV,president,705197,751205,1484840,tonmcg/US_County_Level_Election_Results_08-24,sum of counties
+2024,NY,president,4619195,3578899,8198094,tonmcg/US_County_Level_Election_Results_08-24,sum of counties
+2024,OH,president,2533699,3180116,5765017,tonmcg/US_County_Level_Election_Results_08-24,sum of counties
+2024,OK,president,499599,1036213,1566173,tonmcg/US_County_Level_Election_Results_08-24,sum of counties
+2024,OR,president,1228410,910702,2207592,tonmcg/US_County_Level_Election_Results_08-24,sum of counties
+2024,PA,president,3423042,3543308,7034206,tonmcg/US_County_Level_Election_Results_08-24,sum of counties
+2024,RI,president,285156,214406,510659,tonmcg/US_County_Level_Election_Results_08-24,sum of counties
+2024,SC,president,1028452,1483747,2548140,tonmcg/US_County_Level_Election_Results_08-24,sum of counties
+2024,SD,president,146859,272081,428922,tonmcg/US_County_Level_Election_Results_08-24,sum of counties
+2024,TN,president,1056265,1966865,3063942,tonmcg/US_County_Level_Election_Results_08-24,sum of counties
+2024,TX,president,4835250,6393597,11380105,tonmcg/US_County_Level_Election_Results_08-24,sum of counties
+2024,UT,president,562566,883818,1487951,tonmcg/US_County_Level_Election_Results_08-24,sum of counties
+2024,VA,president,2335395,2075085,4482576,tonmcg/US_County_Level_Election_Results_08-24,sum of counties
+2024,VT,president,235791,119395,366389,tonmcg/US_County_Level_Election_Results_08-24,sum of counties
+2024,WA,president,2245849,1530923,3898835,tonmcg/US_County_Level_Election_Results_08-24,sum of counties
+2024,WI,president,1668229,1697626,3415213,tonmcg/US_County_Level_Election_Results_08-24,sum of counties
+2024,WV,president,214309,533556,762390,tonmcg/US_County_Level_Election_Results_08-24,sum of counties
+2024,WY,president,69527,192633,266353,tonmcg/US_County_Level_Election_Results_08-24,sum of counties
+2026,AK,senate,102962,107171,213733,"pushbuild/us-2026-election-results (unofficial, as of 2026-11-06)","ranked-choice state, first-round votes"
+2026,AL,senate,758465,917860,1678372,"pushbuild/us-2026-election-results (unofficial, as of 2026-11-06)",
+2026,AR,senate,375823,480800,886111,"pushbuild/us-2026-election-results (unofficial, as of 2026-11-06)",
+2026,CA,governor,6307920,3363719,9671639,"pushbuild/us-2026-election-results (unofficial, as of 2026-11-06)",
+2026,CO,senate,1292180,761055,2142854,"pushbuild/us-2026-election-results (unofficial, as of 2026-11-06)",
+2026,DE,senate,240347,137764,378111,"pushbuild/us-2026-election-results (unofficial, as of 2026-11-06)",
+2026,FL,senate,3974148,4211455,8280268,"pushbuild/us-2026-election-results (unofficial, as of 2026-11-06)",
+2026,GA,senate,2466695,1712586,4179281,"pushbuild/us-2026-election-results (unofficial, as of 2026-11-06)",
+2026,IA,senate,682095,627463,1353147,"pushbuild/us-2026-election-results (unofficial, as of 2026-11-06)",
+2026,ID,senate,0,401778,710724,"pushbuild/us-2026-election-results (unofficial, as of 2026-11-06)",no Democratic candidate in this race (decision needed)
+2026,IN,house_contested,993821,924234,1934393,"pushbuild/us-2026-election-results (unofficial, as of 2026-11-06)",9 of 9 districts contested by both D and R
+2026,LA,senate,720111,745961,1466072,"pushbuild/us-2026-election-results (unofficial, as of 2026-11-06)",
+2026,MN,senate,1520571,1233465,2831418,"pushbuild/us-2026-election-results (unofficial, as of 2026-11-06)",
+2026,MO,house_contested,1008238,1022982,2091450,"pushbuild/us-2026-election-results (unofficial, as of 2026-11-06)",8 of 8 districts contested by both D and R; Kansas City election authority added to Jackson County; county rows dropped (county sum != state total in: U.S. Representative - District 5)
+2026,NC,senate,2467972,1643114,4203218,"pushbuild/us-2026-election-results (unofficial, as of 2026-11-06)",
+2026,NE,senate,331250,378244,754367,"pushbuild/us-2026-election-results (unofficial, as of 2026-11-06)",independent ['OSBORN'] counted as D
+2026,NM,senate,458756,266434,725190,"pushbuild/us-2026-election-results (unofficial, as of 2026-11-06)",
+2026,OH,senate,2301042,2077748,4601925,"pushbuild/us-2026-election-results (unofficial, as of 2026-11-06)",
+2026,OK,senate,439522,639860,1118730,"pushbuild/us-2026-election-results (unofficial, as of 2026-11-06)",
+2026,PA,governor,3012327,1908513,4985374,"pushbuild/us-2026-election-results (unofficial, as of 2026-11-06)",
+2026,SC,senate,1043712,951896,2040895,"pushbuild/us-2026-election-results (unofficial, as of 2026-11-06)",
+2026,SD,senate,0,184589,305102,"pushbuild/us-2026-election-results (unofficial, as of 2026-11-06)",no Democratic candidate in this race (decision needed)
+2026,TX,senate,5444982,4249373,9889704,"pushbuild/us-2026-election-results (unofficial, as of 2026-11-06)",
+2026,VA,senate,2198062,1380078,3587658,"pushbuild/us-2026-election-results (unofficial, as of 2026-11-06)",
+2026,VT,governor,283262,324094,618098,"pushbuild/us-2026-election-results (unofficial, as of 2026-11-06)",
+2026,WA,house_contested,1779277,1039496,2830836,"pushbuild/us-2026-election-results (unofficial, as of 2026-11-06)",10 of 10 districts contested by both D and R

@@ -1,0 +1,421 @@
+cbsa,county_fips,county_name,county_pop2024,state_fips,state_abbr,piece_id,land_sqmi,metro_name,metro_pop2024,metro_rank,stadium_in_county
+12060,13013,"Barrow County, GA",96294,13,GA,12060_GA,161.052,"Atlanta-Sandy Springs-Roswell, GA",6411149,8,0
+12060,13035,"Butts County, GA",27127,13,GA,12060_GA,183.69,"Atlanta-Sandy Springs-Roswell, GA",6411149,8,0
+12060,13045,"Carroll County, GA",129911,13,GA,12060_GA,499.116,"Atlanta-Sandy Springs-Roswell, GA",6411149,8,0
+12060,13063,"Clayton County, GA",297703,13,GA,12060_GA,141.703,"Atlanta-Sandy Springs-Roswell, GA",6411149,8,0
+12060,13077,"Coweta County, GA",158233,13,GA,12060_GA,440.996,"Atlanta-Sandy Springs-Roswell, GA",6411149,8,0
+12060,13085,"Dawson County, GA",33748,13,GA,12060_GA,210.828,"Atlanta-Sandy Springs-Roswell, GA",6411149,8,0
+12060,13089,"DeKalb County, GA",770307,13,GA,12060_GA,267.666,"Atlanta-Sandy Springs-Roswell, GA",6411149,8,0
+12060,13097,"Douglas County, GA",151887,13,GA,12060_GA,200.136,"Atlanta-Sandy Springs-Roswell, GA",6411149,8,0
+12060,13113,"Fayette County, GA",125107,13,GA,12060_GA,194.695,"Atlanta-Sandy Springs-Roswell, GA",6411149,8,0
+12060,13117,"Forsyth County, GA",280096,13,GA,12060_GA,224.617,"Atlanta-Sandy Springs-Roswell, GA",6411149,8,0
+12060,13121,"Fulton County, GA",1090354,13,GA,12060_GA,526.83,"Atlanta-Sandy Springs-Roswell, GA",6411149,8,1
+12060,13135,"Gwinnett County, GA",1003869,13,GA,12060_GA,431.126,"Atlanta-Sandy Springs-Roswell, GA",6411149,8,0
+12060,13149,"Heard County, GA",12119,13,GA,12060_GA,295.973,"Atlanta-Sandy Springs-Roswell, GA",6411149,8,0
+12060,13151,"Henry County, GA",259315,13,GA,12060_GA,318.709,"Atlanta-Sandy Springs-Roswell, GA",6411149,8,0
+12060,13159,"Jasper County, GA",17219,13,GA,12060_GA,368.406,"Atlanta-Sandy Springs-Roswell, GA",6411149,8,0
+12060,13187,"Lumpkin County, GA",36016,13,GA,12060_GA,282.944,"Atlanta-Sandy Springs-Roswell, GA",6411149,8,0
+12060,13199,"Meriwether County, GA",21439,13,GA,12060_GA,500.907,"Atlanta-Sandy Springs-Roswell, GA",6411149,8,0
+12060,13211,"Morgan County, GA",21940,13,GA,12060_GA,347.411,"Atlanta-Sandy Springs-Roswell, GA",6411149,8,0
+12060,13217,"Newton County, GA",124010,13,GA,12060_GA,273.814,"Atlanta-Sandy Springs-Roswell, GA",6411149,8,0
+12060,13227,"Pickens County, GA",36580,13,GA,12060_GA,232.055,"Atlanta-Sandy Springs-Roswell, GA",6411149,8,0
+12060,13231,"Pike County, GA",20669,13,GA,12060_GA,216.086,"Atlanta-Sandy Springs-Roswell, GA",6411149,8,0
+12060,13247,"Rockdale County, GA",97610,13,GA,12060_GA,129.819,"Atlanta-Sandy Springs-Roswell, GA",6411149,8,0
+12060,13255,"Spalding County, GA",70292,13,GA,12060_GA,195.97,"Atlanta-Sandy Springs-Roswell, GA",6411149,8,0
+12060,13297,"Walton County, GA",109792,13,GA,12060_GA,326.82,"Atlanta-Sandy Springs-Roswell, GA",6411149,8,0
+12060,13015,"Bartow County, GA",117508,13,GA,12060_GA,458.912,"Atlanta-Sandy Springs-Roswell, GA",6411149,8,0
+12060,13057,"Cherokee County, GA",293513,13,GA,12060_GA,420.955,"Atlanta-Sandy Springs-Roswell, GA",6411149,8,0
+12060,13067,"Cobb County, GA",787538,13,GA,12060_GA,339.69,"Atlanta-Sandy Springs-Roswell, GA",6411149,8,0
+12060,13143,"Haralson County, GA",32404,13,GA,12060_GA,282.165,"Atlanta-Sandy Springs-Roswell, GA",6411149,8,0
+12060,13223,"Paulding County, GA",188549,13,GA,12060_GA,312.385,"Atlanta-Sandy Springs-Roswell, GA",6411149,8,0
+12420,48021,"Bastrop County, TX",114931,48,TX,12420_TX,888.228,"Austin-Round Rock-San Marcos, TX",2550637,25,0
+12420,48055,"Caldwell County, TX",52430,48,TX,12420_TX,544.541,"Austin-Round Rock-San Marcos, TX",2550637,25,0
+12420,48209,"Hays County, TX",292029,48,TX,12420_TX,676.852,"Austin-Round Rock-San Marcos, TX",2550637,25,0
+12420,48453,"Travis County, TX",1363767,48,TX,12420_TX,994.313,"Austin-Round Rock-San Marcos, TX",2550637,25,0
+12420,48491,"Williamson County, TX",727480,48,TX,12420_TX,1115.847,"Austin-Round Rock-San Marcos, TX",2550637,25,0
+12580,24003,"Anne Arundel County, MD",602350,24,MD,12580_MD,414.806,"Baltimore-Columbia-Towson, MD",2859024,22,0
+12580,24005,"Baltimore County, MD",852425,24,MD,12580_MD,598.358,"Baltimore-Columbia-Towson, MD",2859024,22,0
+12580,24013,"Carroll County, MD",177108,24,MD,12580_MD,447.615,"Baltimore-Columbia-Towson, MD",2859024,22,0
+12580,24025,"Harford County, MD",265514,24,MD,12580_MD,437.125,"Baltimore-Columbia-Towson, MD",2859024,22,0
+12580,24027,"Howard County, MD",339668,24,MD,12580_MD,250.95,"Baltimore-Columbia-Towson, MD",2859024,22,0
+12580,24035,"Queen Anne's County, MD",53688,24,MD,12580_MD,371.669,"Baltimore-Columbia-Towson, MD",2859024,22,0
+12580,24510,"Baltimore city, MD",568271,24,MD,12580_MD,80.946,"Baltimore-Columbia-Towson, MD",2859024,22,0
+13820,01007,"Bibb County, AL",22258,01,AL,13820_AL,622.47,"Birmingham, AL",1192583,47,0
+13820,01009,"Blount County, AL",60163,01,AL,13820_AL,644.891,"Birmingham, AL",1192583,47,0
+13820,01021,"Chilton County, AL",47262,01,AL,13820_AL,692.838,"Birmingham, AL",1192583,47,0
+13820,01073,"Jefferson County, AL",664744,01,AL,13820_AL,1111.556,"Birmingham, AL",1192583,47,0
+13820,01115,"St. Clair County, AL",96927,01,AL,13820_AL,631.61,"Birmingham, AL",1192583,47,0
+13820,01117,"Shelby County, AL",235969,01,AL,13820_AL,785.454,"Birmingham, AL",1192583,47,0
+13820,01127,"Walker County, AL",65260,01,AL,13820_AL,791.031,"Birmingham, AL",1192583,47,0
+14460,25021,"Norfolk County, MA",740754,25,MA,14460_MA,396.103,"Boston-Cambridge-Newton, MA-NH",5025517,11,1
+14460,25023,"Plymouth County, MA",542090,25,MA,14460_MA,658.502,"Boston-Cambridge-Newton, MA-NH",5025517,11,0
+14460,25025,"Suffolk County, MA",793144,25,MA,14460_MA,58.257,"Boston-Cambridge-Newton, MA-NH",5025517,11,0
+14460,25009,"Essex County, MA",823938,25,MA,14460_MA,492.514,"Boston-Cambridge-Newton, MA-NH",5025517,11,0
+14460,25017,"Middlesex County, MA",1668956,25,MA,14460_MA,817.878,"Boston-Cambridge-Newton, MA-NH",5025517,11,0
+14460,33015,"Rockingham County, NH",322433,33,NH,14460_NH,695.429,"Boston-Cambridge-Newton, MA-NH",5025517,11,0
+14460,33017,"Strafford County, NH",134202,33,NH,14460_NH,367.463,"Boston-Cambridge-Newton, MA-NH",5025517,11,0
+16740,37007,"Anson County, NC",22432,37,NC,16740_NC,531.461,"Charlotte-Concord-Gastonia, NC-SC",2883370,21,0
+16740,37025,"Cabarrus County, NC",244925,37,NC,16740_NC,361.232,"Charlotte-Concord-Gastonia, NC-SC",2883370,21,0
+16740,37071,"Gaston County, NC",242010,37,NC,16740_NC,355.751,"Charlotte-Concord-Gastonia, NC-SC",2883370,21,0
+16740,37097,"Iredell County, NC",206361,37,NC,16740_NC,574.437,"Charlotte-Concord-Gastonia, NC-SC",2883370,21,0
+16740,37109,"Lincoln County, NC",97611,37,NC,16740_NC,295.851,"Charlotte-Concord-Gastonia, NC-SC",2883370,21,0
+16740,37119,"Mecklenburg County, NC",1206285,37,NC,16740_NC,523.612,"Charlotte-Concord-Gastonia, NC-SC",2883370,21,0
+16740,37159,"Rowan County, NC",153384,37,NC,16740_NC,511.61,"Charlotte-Concord-Gastonia, NC-SC",2883370,21,0
+16740,37179,"Union County, NC",263386,37,NC,16740_NC,632.739,"Charlotte-Concord-Gastonia, NC-SC",2883370,21,0
+16740,45023,"Chester County, SC",32323,45,SC,16740_SC,580.865,"Charlotte-Concord-Gastonia, NC-SC",2883370,21,0
+16740,45057,"Lancaster County, SC",111652,45,SC,16740_SC,549.174,"Charlotte-Concord-Gastonia, NC-SC",2883370,21,0
+16740,45091,"York County, SC",303001,45,SC,16740_SC,680.555,"Charlotte-Concord-Gastonia, NC-SC",2883370,21,0
+16980,17031,"Cook County, IL",5182617,17,IL,16980_IL,944.924,"Chicago-Naperville-Elgin, IL-IN",9408576,3,0
+16980,17043,"DuPage County, IL",937142,17,IL,16980_IL,327.847,"Chicago-Naperville-Elgin, IL-IN",9408576,3,0
+16980,17063,"Grundy County, IL",53835,17,IL,16980_IL,418.128,"Chicago-Naperville-Elgin, IL-IN",9408576,3,0
+16980,17111,"McHenry County, IL",315959,17,IL,16980_IL,603.397,"Chicago-Naperville-Elgin, IL-IN",9408576,3,0
+16980,17197,"Will County, IL",708583,17,IL,16980_IL,835.877,"Chicago-Naperville-Elgin, IL-IN",9408576,3,0
+16980,17037,"DeKalb County, IL",101335,17,IL,16980_IL,631.337,"Chicago-Naperville-Elgin, IL-IN",9408576,3,0
+16980,17089,"Kane County, IL",520997,17,IL,16980_IL,519.272,"Chicago-Naperville-Elgin, IL-IN",9408576,3,0
+16980,17093,"Kendall County, IL",143171,17,IL,16980_IL,320.238,"Chicago-Naperville-Elgin, IL-IN",9408576,3,0
+16980,17097,"Lake County, IL",718604,17,IL,16980_IL,443.679,"Chicago-Naperville-Elgin, IL-IN",9408576,3,0
+16980,18073,"Jasper County, IN",33387,18,IN,16980_IN,559.68,"Chicago-Naperville-Elgin, IL-IN",9408576,3,0
+16980,18089,"Lake County, IN",502955,18,IN,16980_IN,498.89,"Chicago-Naperville-Elgin, IL-IN",9408576,3,0
+16980,18111,"Newton County, IN",14131,18,IN,16980_IN,401.755,"Chicago-Naperville-Elgin, IL-IN",9408576,3,0
+16980,18127,"Porter County, IN",175860,18,IN,16980_IN,418.113,"Chicago-Naperville-Elgin, IL-IN",9408576,3,0
+17140,18029,"Dearborn County, IN",51435,18,IN,17140_IN,305.087,"Cincinnati, OH-KY-IN",2302815,30,0
+17140,18047,"Franklin County, IN",23136,18,IN,17140_IN,384.426,"Cincinnati, OH-KY-IN",2302815,30,0
+17140,18115,"Ohio County, IN",5996,18,IN,17140_IN,86.15,"Cincinnati, OH-KY-IN",2302815,30,0
+17140,21015,"Boone County, KY",144135,21,KY,17140_KY,246.268,"Cincinnati, OH-KY-IN",2302815,30,0
+17140,21023,"Bracken County, KY",8497,21,KY,17140_KY,202.665,"Cincinnati, OH-KY-IN",2302815,30,0
+17140,21037,"Campbell County, KY",94008,21,KY,17140_KY,151.32,"Cincinnati, OH-KY-IN",2302815,30,0
+17140,21077,"Gallatin County, KY",8805,21,KY,17140_KY,98.282,"Cincinnati, OH-KY-IN",2302815,30,0
+17140,21081,"Grant County, KY",25722,21,KY,17140_KY,257.976,"Cincinnati, OH-KY-IN",2302815,30,0
+17140,21117,"Kenton County, KY",174862,21,KY,17140_KY,160.374,"Cincinnati, OH-KY-IN",2302815,30,0
+17140,21191,"Pendleton County, KY",14844,21,KY,17140_KY,277.148,"Cincinnati, OH-KY-IN",2302815,30,0
+17140,39015,"Brown County, OH",44292,39,OH,17140_OH,489.543,"Cincinnati, OH-KY-IN",2302815,30,0
+17140,39017,"Butler County, OH",399542,39,OH,17140_OH,466.516,"Cincinnati, OH-KY-IN",2302815,30,0
+17140,39025,"Clermont County, OH",214123,39,OH,17140_OH,452.56,"Cincinnati, OH-KY-IN",2302815,30,0
+17140,39061,"Hamilton County, OH",837359,39,OH,17140_OH,405.454,"Cincinnati, OH-KY-IN",2302815,30,0
+17140,39165,"Warren County, OH",256059,39,OH,17140_OH,401.417,"Cincinnati, OH-KY-IN",2302815,30,0
+17410,39007,"Ashtabula County, OH",96906,39,OH,17410_OH,702.417,"Cleveland, OH",2171877,34,0
+17410,39035,"Cuyahoga County, OH",1240594,39,OH,17410_OH,457.212,"Cleveland, OH",2171877,34,0
+17410,39055,"Geauga County, OH",95362,39,OH,17410_OH,400.43,"Cleveland, OH",2171877,34,0
+17410,39085,"Lake County, OH",232360,39,OH,17410_OH,229.395,"Cleveland, OH",2171877,34,0
+17410,39093,"Lorain County, OH",322030,39,OH,17410_OH,490.536,"Cleveland, OH",2171877,34,0
+17410,39103,"Medina County, OH",184625,39,OH,17410_OH,421.459,"Cleveland, OH",2171877,34,0
+18140,39041,"Delaware County, OH",237966,39,OH,18140_OH,443.146,"Columbus, OH",2225377,32,0
+18140,39045,"Fairfield County, OH",167762,39,OH,18140_OH,504.365,"Columbus, OH",2225377,32,0
+18140,39049,"Franklin County, OH",1356303,39,OH,18140_OH,532.419,"Columbus, OH",2225377,32,0
+18140,39073,"Hocking County, OH",27429,39,OH,18140_OH,421.349,"Columbus, OH",2225377,32,0
+18140,39089,"Licking County, OH",184898,39,OH,18140_OH,682.427,"Columbus, OH",2225377,32,0
+18140,39097,"Madison County, OH",45531,39,OH,18140_OH,466.688,"Columbus, OH",2225377,32,0
+18140,39117,"Morrow County, OH",35927,39,OH,18140_OH,406.134,"Columbus, OH",2225377,32,0
+18140,39127,"Perry County, OH",35682,39,OH,18140_OH,407.94,"Columbus, OH",2225377,32,0
+18140,39129,"Pickaway County, OH",62158,39,OH,18140_OH,501.265,"Columbus, OH",2225377,32,0
+18140,39159,"Union County, OH",71721,39,OH,18140_OH,431.711,"Columbus, OH",2225377,32,0
+19100,48085,"Collin County, TX",1254658,48,TX,19100_TX,841.365,"Dallas-Fort Worth-Arlington, TX",8344032,4,0
+19100,48113,"Dallas County, TX",2656028,48,TX,19100_TX,873.16,"Dallas-Fort Worth-Arlington, TX",8344032,4,0
+19100,48121,"Denton County, TX",1045120,48,TX,19100_TX,878.75,"Dallas-Fort Worth-Arlington, TX",8344032,4,0
+19100,48139,"Ellis County, TX",232387,48,TX,19100_TX,935.774,"Dallas-Fort Worth-Arlington, TX",8344032,4,0
+19100,48231,"Hunt County, TX",118729,48,TX,19100_TX,840.422,"Dallas-Fort Worth-Arlington, TX",8344032,4,0
+19100,48257,"Kaufman County, TX",197829,48,TX,19100_TX,780.708,"Dallas-Fort Worth-Arlington, TX",8344032,4,0
+19100,48397,"Rockwall County, TX",137044,48,TX,19100_TX,127.21,"Dallas-Fort Worth-Arlington, TX",8344032,4,0
+19100,48251,"Johnson County, TX",210547,48,TX,19100_TX,725.059,"Dallas-Fort Worth-Arlington, TX",8344032,4,0
+19100,48367,"Parker County, TX",179707,48,TX,19100_TX,903.719,"Dallas-Fort Worth-Arlington, TX",8344032,4,0
+19100,48439,"Tarrant County, TX",2230708,48,TX,19100_TX,865.364,"Dallas-Fort Worth-Arlington, TX",8344032,4,1
+19100,48497,"Wise County, TX",81275,48,TX,19100_TX,904.454,"Dallas-Fort Worth-Arlington, TX",8344032,4,0
+19740,08001,"Adams County, CO",542973,08,CO,19740_CO,1166.792,"Denver-Aurora-Centennial, CO",3052498,19,0
+19740,08005,"Arapahoe County, CO",666918,08,CO,19740_CO,797.887,"Denver-Aurora-Centennial, CO",3052498,19,0
+19740,08014,"Broomfield County, CO",78323,08,CO,19740_CO,32.968,"Denver-Aurora-Centennial, CO",3052498,19,0
+19740,08019,"Clear Creek County, CO",9076,08,CO,19740_CO,395.073,"Denver-Aurora-Centennial, CO",3052498,19,0
+19740,08031,"Denver County, CO",729019,08,CO,19740_CO,153.074,"Denver-Aurora-Centennial, CO",3052498,19,0
+19740,08035,"Douglas County, CO",393995,08,CO,19740_CO,840.888,"Denver-Aurora-Centennial, CO",3052498,19,0
+19740,08039,"Elbert County, CO",29382,08,CO,19740_CO,1850.086,"Denver-Aurora-Centennial, CO",3052498,19,0
+19740,08047,"Gilpin County, CO",5963,08,CO,19740_CO,150.023,"Denver-Aurora-Centennial, CO",3052498,19,0
+19740,08059,"Jefferson County, CO",578533,08,CO,19740_CO,764.39,"Denver-Aurora-Centennial, CO",3052498,19,0
+19740,08093,"Park County, CO",18316,08,CO,19740_CO,2193.51,"Denver-Aurora-Centennial, CO",3052498,19,0
+19820,26163,"Wayne County, MI",1771063,26,MI,19820_MI,611.84,"Detroit-Warren-Dearborn, MI",4400578,14,0
+19820,26087,"Lapeer County, MI",89168,26,MI,19820_MI,646.983,"Detroit-Warren-Dearborn, MI",4400578,14,0
+19820,26093,"Livingston County, MI",196976,26,MI,19820_MI,565.284,"Detroit-Warren-Dearborn, MI",4400578,14,0
+19820,26099,"Macomb County, MI",886175,26,MI,19820_MI,479.35,"Detroit-Warren-Dearborn, MI",4400578,14,0
+19820,26125,"Oakland County, MI",1296888,26,MI,19820_MI,867.399,"Detroit-Warren-Dearborn, MI",4400578,14,0
+19820,26147,"St. Clair County, MI",160308,26,MI,19820_MI,721.501,"Detroit-Warren-Dearborn, MI",4400578,14,0
+23420,06019,"Fresno County, CA",1024125,06,CA,23420_CA,5958.582,"Fresno, CA",1189557,48,0
+23420,06039,"Madera County, CA",165432,06,CA,23420_CA,2136.709,"Fresno, CA",1189557,48,0
+24340,26015,"Barry County, MI",64025,26,MI,24340_MI,553.104,"Grand Rapids-Wyoming-Kentwood, MI",1178826,49,0
+24340,26067,"Ionia County, MI",66250,26,MI,24340_MI,571.32,"Grand Rapids-Wyoming-Kentwood, MI",1178826,49,0
+24340,26081,"Kent County, MI",673002,26,MI,24340_MI,848.931,"Grand Rapids-Wyoming-Kentwood, MI",1178826,49,0
+24340,26117,"Montcalm County, MI",69314,26,MI,24340_MI,705.329,"Grand Rapids-Wyoming-Kentwood, MI",1178826,49,0
+24340,26139,"Ottawa County, MI",306235,26,MI,24340_MI,563.52,"Grand Rapids-Wyoming-Kentwood, MI",1178826,49,0
+25540,09110,"Capitol Planning Region, CT",991508,09,CT,25540_CT,1027.354,"Hartford-West Hartford-East Hartford, CT",1169048,50,0
+25540,09130,"Lower Connecticut River Valley Planning Region, CT",177540,09,CT,25540_CT,424.117,"Hartford-West Hartford-East Hartford, CT",1169048,50,0
+26420,48015,"Austin County, TX",32546,48,TX,26420_TX,646.496,"Houston-Pasadena-The Woodlands, TX",7796182,5,0
+26420,48039,"Brazoria County, TX",413224,48,TX,26420_TX,1363.286,"Houston-Pasadena-The Woodlands, TX",7796182,5,0
+26420,48071,"Chambers County, TX",56179,48,TX,26420_TX,597.212,"Houston-Pasadena-The Woodlands, TX",7796182,5,0
+26420,48157,"Fort Bend County, TX",958434,48,TX,26420_TX,861.785,"Houston-Pasadena-The Woodlands, TX",7796182,5,0
+26420,48167,"Galveston County, TX",367407,48,TX,26420_TX,379.413,"Houston-Pasadena-The Woodlands, TX",7796182,5,0
+26420,48201,"Harris County, TX",5009302,48,TX,26420_TX,1707.288,"Houston-Pasadena-The Woodlands, TX",7796182,5,1
+26420,48291,"Liberty County, TX",115042,48,TX,26420_TX,1158.462,"Houston-Pasadena-The Woodlands, TX",7796182,5,0
+26420,48339,"Montgomery County, TX",749613,48,TX,26420_TX,1042.179,"Houston-Pasadena-The Woodlands, TX",7796182,5,0
+26420,48407,"San Jacinto County, TX",29326,48,TX,26420_TX,569.243,"Houston-Pasadena-The Woodlands, TX",7796182,5,0
+26420,48473,"Waller County, TX",65109,48,TX,26420_TX,513.297,"Houston-Pasadena-The Woodlands, TX",7796182,5,0
+26900,18011,"Boone County, IN",78773,18,IN,26900_IN,422.882,"Indianapolis-Carmel-Greenwood, IN",2174833,33,0
+26900,18013,"Brown County, IN",15650,18,IN,26900_IN,311.987,"Indianapolis-Carmel-Greenwood, IN",2174833,33,0
+26900,18057,"Hamilton County, IN",379704,18,IN,26900_IN,394.388,"Indianapolis-Carmel-Greenwood, IN",2174833,33,0
+26900,18059,"Hancock County, IN",88810,18,IN,26900_IN,305.957,"Indianapolis-Carmel-Greenwood, IN",2174833,33,0
+26900,18063,"Hendricks County, IN",190629,18,IN,26900_IN,406.894,"Indianapolis-Carmel-Greenwood, IN",2174833,33,0
+26900,18081,"Johnson County, IN",170614,18,IN,26900_IN,320.415,"Indianapolis-Carmel-Greenwood, IN",2174833,33,0
+26900,18095,"Madison County, IN",134222,18,IN,26900_IN,451.921,"Indianapolis-Carmel-Greenwood, IN",2174833,33,0
+26900,18097,"Marion County, IN",981628,18,IN,26900_IN,395.996,"Indianapolis-Carmel-Greenwood, IN",2174833,33,0
+26900,18109,"Morgan County, IN",73825,18,IN,26900_IN,403.831,"Indianapolis-Carmel-Greenwood, IN",2174833,33,0
+26900,18145,"Shelby County, IN",45654,18,IN,26900_IN,411.136,"Indianapolis-Carmel-Greenwood, IN",2174833,33,0
+26900,18159,"Tipton County, IN",15324,18,IN,26900_IN,260.541,"Indianapolis-Carmel-Greenwood, IN",2174833,33,0
+27260,12003,"Baker County, FL",29325,12,FL,27260_FL,585.23,"Jacksonville, FL",1760548,38,0
+27260,12019,"Clay County, FL",236760,12,FL,27260_FL,604.598,"Jacksonville, FL",1760548,38,0
+27260,12031,"Duval County, FL",1055159,12,FL,27260_FL,762.623,"Jacksonville, FL",1760548,38,0
+27260,12089,"Nassau County, FL",104376,12,FL,27260_FL,648.681,"Jacksonville, FL",1760548,38,0
+27260,12109,"St. Johns County, FL",334928,12,FL,27260_FL,600.645,"Jacksonville, FL",1760548,38,0
+28140,20091,"Johnson County, KS",632276,20,KS,28140_KS,473.62,"Kansas City, MO-KS",2253579,31,0
+28140,20103,"Leavenworth County, KS",84670,20,KS,28140_KS,463.408,"Kansas City, MO-KS",2253579,31,0
+28140,20107,"Linn County, KS",9841,20,KS,28140_KS,594.081,"Kansas City, MO-KS",2253579,31,0
+28140,20121,"Miami County, KS",35737,20,KS,28140_KS,575.88,"Kansas City, MO-KS",2253579,31,0
+28140,20209,"Wyandotte County, KS",169418,20,KS,28140_KS,151.638,"Kansas City, MO-KS",2253579,31,0
+28140,29013,"Bates County, MO",16394,29,MO,28140_MO,836.696,"Kansas City, MO-KS",2253579,31,0
+28140,29025,"Caldwell County, MO",9000,29,MO,28140_MO,426.393,"Kansas City, MO-KS",2253579,31,0
+28140,29037,"Cass County, MO",113873,29,MO,28140_MO,696.615,"Kansas City, MO-KS",2253579,31,0
+28140,29047,"Clay County, MO",263370,29,MO,28140_MO,397.658,"Kansas City, MO-KS",2253579,31,0
+28140,29049,"Clinton County, MO",21721,29,MO,28140_MO,418.94,"Kansas City, MO-KS",2253579,31,0
+28140,29095,"Jackson County, MO",727362,29,MO,28140_MO,604.52,"Kansas City, MO-KS",2253579,31,1
+28140,29107,"Lafayette County, MO",33511,29,MO,28140_MO,628.284,"Kansas City, MO-KS",2253579,31,0
+28140,29165,"Platte County, MO",113207,29,MO,28140_MO,419.823,"Kansas City, MO-KS",2253579,31,0
+28140,29177,"Ray County, MO",23199,29,MO,28140_MO,568.979,"Kansas City, MO-KS",2253579,31,0
+29820,32003,"Clark County, NV",2398871,32,NV,29820_NV,7891.661,"Las Vegas-Henderson-North Las Vegas, NV",2398871,29,0
+31080,06059,"Orange County, CA",3170435,06,CA,31080_CA,792.867,"Los Angeles-Long Beach-Anaheim, CA",12927614,2,0
+31080,06037,"Los Angeles County, CA",9757179,06,CA,31080_CA,4060.254,"Los Angeles-Long Beach-Anaheim, CA",12927614,2,1
+31140,18019,"Clark County, IN",127479,18,IN,31140_IN,372.487,"Louisville/Jefferson County, KY-IN",1394234,43,0
+31140,18043,"Floyd County, IN",81931,18,IN,31140_IN,148.486,"Louisville/Jefferson County, KY-IN",1394234,43,0
+31140,18061,"Harrison County, IN",39978,18,IN,31140_IN,484.081,"Louisville/Jefferson County, KY-IN",1394234,43,0
+31140,18175,"Washington County, IN",28345,18,IN,31140_IN,513.689,"Louisville/Jefferson County, KY-IN",1394234,43,0
+31140,21029,"Bullitt County, KY",85802,21,KY,31140_KY,297.085,"Louisville/Jefferson County, KY-IN",1394234,43,0
+31140,21103,"Henry County, KY",16198,21,KY,31140_KY,286.251,"Louisville/Jefferson County, KY-IN",1394234,43,0
+31140,21111,"Jefferson County, KY",793881,21,KY,31140_KY,380.83,"Louisville/Jefferson County, KY-IN",1394234,43,0
+31140,21163,"Meade County, KY",30442,21,KY,31140_KY,305.463,"Louisville/Jefferson County, KY-IN",1394234,43,0
+31140,21179,"Nelson County, KY",48706,21,KY,31140_KY,418.686,"Louisville/Jefferson County, KY-IN",1394234,43,0
+31140,21185,"Oldham County, KY",70525,21,KY,31140_KY,187.294,"Louisville/Jefferson County, KY-IN",1394234,43,0
+31140,21211,"Shelby County, KY",50124,21,KY,31140_KY,379.79,"Louisville/Jefferson County, KY-IN",1394234,43,0
+31140,21215,"Spencer County, KY",20823,21,KY,31140_KY,186.671,"Louisville/Jefferson County, KY-IN",1394234,43,0
+32820,05035,"Crittenden County, AR",46633,05,AR,32820_AR,611.812,"Memphis, TN-MS-AR",1339345,45,0
+32820,28009,"Benton County, MS",7566,28,MS,32820_MS,406.616,"Memphis, TN-MS-AR",1339345,45,0
+32820,28033,"DeSoto County, MS",195871,28,MS,32820_MS,476.394,"Memphis, TN-MS-AR",1339345,45,0
+32820,28093,"Marshall County, MS",34374,28,MS,32820_MS,706.192,"Memphis, TN-MS-AR",1339345,45,0
+32820,28137,"Tate County, MS",28551,28,MS,32820_MS,404.763,"Memphis, TN-MS-AR",1339345,45,0
+32820,28143,"Tunica County, MS",9157,28,MS,32820_MS,454.13,"Memphis, TN-MS-AR",1339345,45,0
+32820,47047,"Fayette County, TN",44476,47,TN,32820_TN,704.124,"Memphis, TN-MS-AR",1339345,45,0
+32820,47157,"Shelby County, TN",910530,47,TN,32820_TN,752.764,"Memphis, TN-MS-AR",1339345,45,0
+32820,47167,"Tipton County, TN",62187,47,TN,32820_TN,455.611,"Memphis, TN-MS-AR",1339345,45,0
+33100,12011,"Broward County, FL",2037472,12,FL,33100_FL,1202.9,"Miami-Fort Lauderdale-West Palm Beach, FL",6457988,6,0
+33100,12086,"Miami-Dade County, FL",2838461,12,FL,33100_FL,1899.954,"Miami-Fort Lauderdale-West Palm Beach, FL",6457988,6,1
+33100,12099,"Palm Beach County, FL",1582055,12,FL,33100_FL,1964.32,"Miami-Fort Lauderdale-West Palm Beach, FL",6457988,6,0
+33340,55079,"Milwaukee County, WI",924740,55,WI,33340_WI,241.457,"Milwaukee-Waukesha, WI",1574452,40,0
+33340,55089,"Ozaukee County, WI",93956,55,WI,33340_WI,233.011,"Milwaukee-Waukesha, WI",1574452,40,0
+33340,55131,"Washington County, WI",138727,55,WI,33340_WI,430.644,"Milwaukee-Waukesha, WI",1574452,40,0
+33340,55133,"Waukesha County, WI",417029,55,WI,33340_WI,549.725,"Milwaukee-Waukesha, WI",1574452,40,0
+33460,27003,"Anoka County, MN",376840,27,MN,33460_MN,421.973,"Minneapolis-St. Paul-Bloomington, MN-WI",3757952,16,0
+33460,27019,"Carver County, MN",112628,27,MN,33460_MN,353.879,"Minneapolis-St. Paul-Bloomington, MN-WI",3757952,16,0
+33460,27025,"Chisago County, MN",59105,27,MN,33460_MN,414.901,"Minneapolis-St. Paul-Bloomington, MN-WI",3757952,16,0
+33460,27037,"Dakota County, MN",453156,27,MN,33460_MN,562.557,"Minneapolis-St. Paul-Bloomington, MN-WI",3757952,16,0
+33460,27053,"Hennepin County, MN",1273334,27,MN,33460_MN,554.019,"Minneapolis-St. Paul-Bloomington, MN-WI",3757952,16,0
+33460,27059,"Isanti County, MN",43687,27,MN,33460_MN,435.781,"Minneapolis-St. Paul-Bloomington, MN-WI",3757952,16,0
+33460,27079,"Le Sueur County, MN",29458,27,MN,33460_MN,448.776,"Minneapolis-St. Paul-Bloomington, MN-WI",3757952,16,0
+33460,27095,"Mille Lacs County, MN",27577,27,MN,33460_MN,572.306,"Minneapolis-St. Paul-Bloomington, MN-WI",3757952,16,0
+33460,27123,"Ramsey County, MN",542015,27,MN,33460_MN,152.257,"Minneapolis-St. Paul-Bloomington, MN-WI",3757952,16,0
+33460,27139,"Scott County, MN",157206,27,MN,33460_MN,356.11,"Minneapolis-St. Paul-Bloomington, MN-WI",3757952,16,0
+33460,27141,"Sherburne County, MN",103059,27,MN,33460_MN,432.948,"Minneapolis-St. Paul-Bloomington, MN-WI",3757952,16,0
+33460,27163,"Washington County, MN",283960,27,MN,33460_MN,384.753,"Minneapolis-St. Paul-Bloomington, MN-WI",3757952,16,0
+33460,27171,"Wright County, MN",154593,27,MN,33460_MN,661.144,"Minneapolis-St. Paul-Bloomington, MN-WI",3757952,16,0
+33460,55093,"Pierce County, WI",43380,55,WI,33460_WI,574.018,"Minneapolis-St. Paul-Bloomington, MN-WI",3757952,16,0
+33460,55109,"St. Croix County, WI",97954,55,WI,33460_WI,722.158,"Minneapolis-St. Paul-Bloomington, MN-WI",3757952,16,0
+34980,47015,"Cannon County, TN",15142,47,TN,34980_TN,265.635,"Nashville-Davidson--Murfreesboro--Franklin, TN",2150553,35,0
+34980,47021,"Cheatham County, TN",42604,47,TN,34980_TN,302.498,"Nashville-Davidson--Murfreesboro--Franklin, TN",2150553,35,0
+34980,47037,"Davidson County, TN",729505,47,TN,34980_TN,503.481,"Nashville-Davidson--Murfreesboro--Franklin, TN",2150553,35,0
+34980,47043,"Dickson County, TN",57641,47,TN,34980_TN,489.899,"Nashville-Davidson--Murfreesboro--Franklin, TN",2150553,35,0
+34980,47081,"Hickman County, TN",25859,47,TN,34980_TN,612.483,"Nashville-Davidson--Murfreesboro--Franklin, TN",2150553,35,0
+34980,47111,"Macon County, TN",27189,47,TN,34980_TN,307.144,"Nashville-Davidson--Murfreesboro--Franklin, TN",2150553,35,0
+34980,47119,"Maury County, TN",113411,47,TN,34980_TN,613.083,"Nashville-Davidson--Murfreesboro--Franklin, TN",2150553,35,0
+34980,47147,"Robertson County, TN",78459,47,TN,34980_TN,476.336,"Nashville-Davidson--Murfreesboro--Franklin, TN",2150553,35,0
+34980,47149,"Rutherford County, TN",376996,47,TN,34980_TN,619.267,"Nashville-Davidson--Murfreesboro--Franklin, TN",2150553,35,0
+34980,47159,"Smith County, TN",20783,47,TN,34980_TN,314.278,"Nashville-Davidson--Murfreesboro--Franklin, TN",2150553,35,0
+34980,47165,"Sumner County, TN",211721,47,TN,34980_TN,529.454,"Nashville-Davidson--Murfreesboro--Franklin, TN",2150553,35,0
+34980,47169,"Trousdale County, TN",12159,47,TN,34980_TN,114.342,"Nashville-Davidson--Murfreesboro--Franklin, TN",2150553,35,0
+34980,47187,"Williamson County, TN",269136,47,TN,34980_TN,582.911,"Nashville-Davidson--Murfreesboro--Franklin, TN",2150553,35,0
+34980,47189,"Wilson County, TN",169948,47,TN,34980_TN,571.088,"Nashville-Davidson--Murfreesboro--Franklin, TN",2150553,35,0
+35620,34023,"Middlesex County, NJ",890119,34,NJ,35620_NJ,309.252,"New York-Newark-Jersey City, NY-NJ",19940274,1,0
+35620,34025,"Monmouth County, NJ",647520,34,NJ,35620_NJ,468.204,"New York-Newark-Jersey City, NY-NJ",19940274,1,0
+35620,34029,"Ocean County, NJ",666434,34,NJ,35620_NJ,628.29,"New York-Newark-Jersey City, NY-NJ",19940274,1,0
+35620,34035,"Somerset County, NJ",357467,34,NJ,35620_NJ,301.867,"New York-Newark-Jersey City, NY-NJ",19940274,1,0
+35620,36059,"Nassau County, NY",1392438,36,NY,35620_NY,284.544,"New York-Newark-Jersey City, NY-NJ",19940274,1,0
+35620,36103,"Suffolk County, NY",1535909,36,NY,35620_NY,910.934,"New York-Newark-Jersey City, NY-NJ",19940274,1,0
+35620,34013,"Essex County, NJ",881527,34,NJ,35620_NJ,126.083,"New York-Newark-Jersey City, NY-NJ",19940274,1,0
+35620,34019,"Hunterdon County, NJ",131708,34,NJ,35620_NJ,427.835,"New York-Newark-Jersey City, NY-NJ",19940274,1,0
+35620,34027,"Morris County, NJ",523053,34,NJ,35620_NJ,461.026,"New York-Newark-Jersey City, NY-NJ",19940274,1,0
+35620,34037,"Sussex County, NJ",147444,34,NJ,35620_NJ,518.489,"New York-Newark-Jersey City, NY-NJ",19940274,1,0
+35620,34039,"Union County, NJ",594160,34,NJ,35620_NJ,102.767,"New York-Newark-Jersey City, NY-NJ",19940274,1,0
+35620,34003,"Bergen County, NJ",978641,34,NJ,35620_NJ,232.794,"New York-Newark-Jersey City, NY-NJ",19940274,1,1
+35620,34017,"Hudson County, NJ",736185,34,NJ,35620_NJ,46.193,"New York-Newark-Jersey City, NY-NJ",19940274,1,0
+35620,34031,"Passaic County, NJ",526597,34,NJ,35620_NJ,186.132,"New York-Newark-Jersey City, NY-NJ",19940274,1,0
+35620,36005,"Bronx County, NY",1384724,36,NY,35620_NY,42.176,"New York-Newark-Jersey City, NY-NJ",19940274,1,0
+35620,36047,"Kings County, NY",2617631,36,NY,35620_NY,69.377,"New York-Newark-Jersey City, NY-NJ",19940274,1,0
+35620,36061,"New York County, NY",1660664,36,NY,35620_NY,22.658,"New York-Newark-Jersey City, NY-NJ",19940274,1,0
+35620,36079,"Putnam County, NY",98409,36,NY,35620_NY,230.252,"New York-Newark-Jersey City, NY-NJ",19940274,1,0
+35620,36081,"Queens County, NY",2316841,36,NY,35620_NY,108.724,"New York-Newark-Jersey City, NY-NJ",19940274,1,0
+35620,36085,"Richmond County, NY",498212,36,NY,35620_NY,57.523,"New York-Newark-Jersey City, NY-NJ",19940274,1,0
+35620,36087,"Rockland County, NY",348144,36,NY,35620_NY,173.685,"New York-Newark-Jersey City, NY-NJ",19940274,1,0
+35620,36119,"Westchester County, NY",1006447,36,NY,35620_NY,430.817,"New York-Newark-Jersey City, NY-NJ",19940274,1,0
+36420,40017,"Canadian County, OK",181760,40,OK,36420_OK,896.573,"Oklahoma City, OK",1497821,42,0
+36420,40027,"Cleveland County, OK",303952,40,OK,36420_OK,538.908,"Oklahoma City, OK",1497821,42,0
+36420,40051,"Grady County, OK",58353,40,OK,36420_OK,1100.54,"Oklahoma City, OK",1497821,42,0
+36420,40081,"Lincoln County, OK",34972,40,OK,36420_OK,952.372,"Oklahoma City, OK",1497821,42,0
+36420,40083,"Logan County, OK",53860,40,OK,36420_OK,743.736,"Oklahoma City, OK",1497821,42,0
+36420,40087,"McClain County, OK",48434,40,OK,36420_OK,570.72,"Oklahoma City, OK",1497821,42,0
+36420,40109,"Oklahoma County, OK",816490,40,OK,36420_OK,708.9,"Oklahoma City, OK",1497821,42,0
+36740,12069,"Lake County, FL",444204,12,FL,36740_FL,952.139,"Orlando-Kissimmee-Sanford, FL",2940513,20,0
+36740,12095,"Orange County, FL",1533646,12,FL,36740_FL,903.032,"Orlando-Kissimmee-Sanford, FL",2940513,20,0
+36740,12097,"Osceola County, FL",468058,12,FL,36740_FL,1327.5,"Orlando-Kissimmee-Sanford, FL",2940513,20,0
+36740,12117,"Seminole County, FL",494605,12,FL,36740_FL,309.368,"Orlando-Kissimmee-Sanford, FL",2940513,20,0
+37980,34005,"Burlington County, NJ",475515,34,NJ,37980_NJ,799.285,"Philadelphia-Camden-Wilmington, PA-NJ-DE-MD",6330422,9,0
+37980,34007,"Camden County, NJ",533988,34,NJ,37980_NJ,221.364,"Philadelphia-Camden-Wilmington, PA-NJ-DE-MD",6330422,9,0
+37980,34015,"Gloucester County, NJ",311783,34,NJ,37980_NJ,322.009,"Philadelphia-Camden-Wilmington, PA-NJ-DE-MD",6330422,9,0
+37980,42017,"Bucks County, PA",650131,42,PA,37980_PA,604.447,"Philadelphia-Camden-Wilmington, PA-NJ-DE-MD",6330422,9,0
+37980,42029,"Chester County, PA",560745,42,PA,37980_PA,750.551,"Philadelphia-Camden-Wilmington, PA-NJ-DE-MD",6330422,9,0
+37980,42091,"Montgomery County, PA",879190,42,PA,37980_PA,482.936,"Philadelphia-Camden-Wilmington, PA-NJ-DE-MD",6330422,9,0
+37980,42045,"Delaware County, PA",584882,42,PA,37980_PA,183.808,"Philadelphia-Camden-Wilmington, PA-NJ-DE-MD",6330422,9,0
+37980,42101,"Philadelphia County, PA",1573916,42,PA,37980_PA,134.325,"Philadelphia-Camden-Wilmington, PA-NJ-DE-MD",6330422,9,1
+37980,10003,"New Castle County, DE",588093,10,DE,37980_DE,426.338,"Philadelphia-Camden-Wilmington, PA-NJ-DE-MD",6330422,9,0
+37980,24015,"Cecil County, MD",106305,24,MD,37980_MD,346.3,"Philadelphia-Camden-Wilmington, PA-NJ-DE-MD",6330422,9,0
+37980,34033,"Salem County, NJ",65874,34,NJ,37980_NJ,331.861,"Philadelphia-Camden-Wilmington, PA-NJ-DE-MD",6330422,9,0
+38060,04013,"Maricopa County, AZ",4673096,04,AZ,38060_AZ,9202.016,"Phoenix-Mesa-Chandler, AZ",5186958,10,0
+38060,04021,"Pinal County, AZ",513862,04,AZ,38060_AZ,5366.677,"Phoenix-Mesa-Chandler, AZ",5186958,10,0
+38300,42003,"Allegheny County, PA",1231814,42,PA,38300_PA,729.952,"Pittsburgh, PA",2429917,28,0
+38300,42005,"Armstrong County, PA",63679,42,PA,38300_PA,653.321,"Pittsburgh, PA",2429917,28,0
+38300,42007,"Beaver County, PA",165540,42,PA,38300_PA,434.695,"Pittsburgh, PA",2429917,28,0
+38300,42019,"Butler County, PA",199341,42,PA,38300_PA,789.482,"Pittsburgh, PA",2429917,28,0
+38300,42051,"Fayette County, PA",123941,42,PA,38300_PA,790.758,"Pittsburgh, PA",2429917,28,0
+38300,42073,"Lawrence County, PA",84233,42,PA,38300_PA,357.39,"Pittsburgh, PA",2429917,28,0
+38300,42125,"Washington County, PA",210434,42,PA,38300_PA,857.01,"Pittsburgh, PA",2429917,28,0
+38300,42129,"Westmoreland County, PA",350935,42,PA,38300_PA,1027.71,"Pittsburgh, PA",2429917,28,0
+38900,41005,"Clackamas County, OR",425857,41,OR,38900_OR,1870.711,"Portland-Vancouver-Hillsboro, OR-WA",2537904,26,0
+38900,41009,"Columbia County, OR",54063,41,OR,38900_OR,658.684,"Portland-Vancouver-Hillsboro, OR-WA",2537904,26,0
+38900,41051,"Multnomah County, OR",795897,41,OR,38900_OR,431.019,"Portland-Vancouver-Hillsboro, OR-WA",2537904,26,0
+38900,41067,"Washington County, OR",611272,41,OR,38900_OR,724.272,"Portland-Vancouver-Hillsboro, OR-WA",2537904,26,0
+38900,41071,"Yamhill County, OR",110886,41,OR,38900_OR,715.938,"Portland-Vancouver-Hillsboro, OR-WA",2537904,26,0
+38900,53011,"Clark County, WA",527269,53,WA,38900_WA,628.501,"Portland-Vancouver-Hillsboro, OR-WA",2537904,26,0
+38900,53059,"Skamania County, WA",12660,53,WA,38900_WA,1658.268,"Portland-Vancouver-Hillsboro, OR-WA",2537904,26,0
+39300,25005,"Bristol County, MA",588593,25,MA,39300_MA,553.113,"Providence-Warwick, RI-MA",1700901,39,0
+39300,44001,"Bristol County, RI",50145,44,RI,39300_RI,24.132,"Providence-Warwick, RI-MA",1700901,39,0
+39300,44003,"Kent County, RI",172450,44,RI,39300_RI,168.568,"Providence-Warwick, RI-MA",1700901,39,0
+39300,44005,"Newport County, RI",83468,44,RI,39300_RI,102.431,"Providence-Warwick, RI-MA",1700901,39,0
+39300,44007,"Providence County, RI",675912,44,RI,39300_RI,409.484,"Providence-Warwick, RI-MA",1700901,39,0
+39300,44009,"Washington County, RI",130333,44,RI,39300_RI,329.279,"Providence-Warwick, RI-MA",1700901,39,0
+39580,37069,"Franklin County, NC",79771,37,NC,39580_NC,491.802,"Raleigh-Cary, NC",1562009,41,0
+39580,37101,"Johnston County, NC",249794,37,NC,39580_NC,792.017,"Raleigh-Cary, NC",1562009,41,0
+39580,37183,"Wake County, NC",1232444,37,NC,39580_NC,834.607,"Raleigh-Cary, NC",1562009,41,0
+40060,51007,"Amelia County, VA",13716,51,VA,40060_VA,355.36,"Richmond, VA",1370165,44,0
+40060,51036,"Charles City County, VA",6564,51,VA,40060_VA,182.901,"Richmond, VA",1370165,44,0
+40060,51041,"Chesterfield County, VA",389793,51,VA,40060_VA,423.506,"Richmond, VA",1370165,44,0
+40060,51053,"Dinwiddie County, VA",28576,51,VA,40060_VA,503.826,"Richmond, VA",1370165,44,0
+40060,51075,"Goochland County, VA",28223,51,VA,40060_VA,282.101,"Richmond, VA",1370165,44,0
+40060,51085,"Hanover County, VA",115309,51,VA,40060_VA,467.573,"Richmond, VA",1370165,44,0
+40060,51087,"Henrico County, VA",338696,51,VA,40060_VA,233.699,"Richmond, VA",1370165,44,0
+40060,51097,"King and Queen County, VA",6747,51,VA,40060_VA,315.131,"Richmond, VA",1370165,44,0
+40060,51101,"King William County, VA",19232,51,VA,40060_VA,273.91,"Richmond, VA",1370165,44,0
+40060,51127,"New Kent County, VA",27218,51,VA,40060_VA,210.031,"Richmond, VA",1370165,44,0
+40060,51145,"Powhatan County, VA",32392,51,VA,40060_VA,260.202,"Richmond, VA",1370165,44,0
+40060,51149,"Prince George County, VA",43589,51,VA,40060_VA,265.342,"Richmond, VA",1370165,44,0
+40060,51183,"Sussex County, VA",10753,51,VA,40060_VA,490.244,"Richmond, VA",1370165,44,0
+40060,51570,"Colonial Heights city, VA",18674,51,VA,40060_VA,7.519,"Richmond, VA",1370165,44,0
+40060,51670,"Hopewell city, VA",22970,51,VA,40060_VA,10.354,"Richmond, VA",1370165,44,0
+40060,51730,"Petersburg city, VA",34058,51,VA,40060_VA,22.72,"Richmond, VA",1370165,44,0
+40060,51760,"Richmond city, VA",233655,51,VA,40060_VA,59.925,"Richmond, VA",1370165,44,0
+40140,06065,"Riverside County, CA",2529933,06,CA,40140_CA,7209.254,"Riverside-San Bernardino-Ontario, CA",4744214,12,0
+40140,06071,"San Bernardino County, CA",2214281,06,CA,40140_CA,20068.167,"Riverside-San Bernardino-Ontario, CA",4744214,12,0
+40900,06017,"El Dorado County, CA",192823,06,CA,40900_CA,1707.841,"Sacramento-Roseville-Folsom, CA",2463127,27,0
+40900,06061,"Placer County, CA",433822,06,CA,40900_CA,1407.073,"Sacramento-Roseville-Folsom, CA",2463127,27,0
+40900,06067,"Sacramento County, CA",1611231,06,CA,40900_CA,965.28,"Sacramento-Roseville-Folsom, CA",2463127,27,0
+40900,06113,"Yolo County, CA",225251,06,CA,40900_CA,1012.988,"Sacramento-Roseville-Folsom, CA",2463127,27,0
+41180,17005,"Bond County, IL",16576,17,IL,41180_IL,380.336,"St. Louis, MO-IL",2811927,23,0
+41180,17013,"Calhoun County, IL",4224,17,IL,41180_IL,253.829,"St. Louis, MO-IL",2811927,23,0
+41180,17027,"Clinton County, IL",37087,17,IL,41180_IL,473.941,"St. Louis, MO-IL",2811927,23,0
+41180,17083,"Jersey County, IL",21150,17,IL,41180_IL,369.556,"St. Louis, MO-IL",2811927,23,0
+41180,17117,"Macoupin County, IL",43895,17,IL,41180_IL,862.974,"St. Louis, MO-IL",2811927,23,0
+41180,17119,"Madison County, IL",263017,17,IL,41180_IL,715.519,"St. Louis, MO-IL",2811927,23,0
+41180,17133,"Monroe County, IL",34969,17,IL,41180_IL,385.301,"St. Louis, MO-IL",2811927,23,0
+41180,17163,"St. Clair County, IL",251149,17,IL,41180_IL,657.748,"St. Louis, MO-IL",2811927,23,0
+41180,29071,"Franklin County, MO",107256,29,MO,41180_MO,922.684,"St. Louis, MO-IL",2811927,23,0
+41180,29099,"Jefferson County, MO",231888,29,MO,41180_MO,656.264,"St. Louis, MO-IL",2811927,23,0
+41180,29113,"Lincoln County, MO",65888,29,MO,41180_MO,626.563,"St. Louis, MO-IL",2811927,23,0
+41180,29183,"St. Charles County, MO",423726,29,MO,41180_MO,560.501,"St. Louis, MO-IL",2811927,23,0
+41180,29189,"St. Louis County, MO",992929,29,MO,41180_MO,507.995,"St. Louis, MO-IL",2811927,23,0
+41180,29219,"Warren County, MO",38478,29,MO,41180_MO,428.592,"St. Louis, MO-IL",2811927,23,0
+41180,29510,"St. Louis city, MO",279695,29,MO,41180_MO,61.72,"St. Louis, MO-IL",2811927,23,0
+41620,49035,"Salt Lake County, UT",1216274,49,UT,41620_UT,752.852,"Salt Lake City-Murray, UT",1300762,46,0
+41620,49045,"Tooele County, UT",84488,49,UT,41620_UT,7040.271,"Salt Lake City-Murray, UT",1300762,46,0
+41700,48013,"Atascosa County, TX",52783,48,TX,41700_TX,1219.542,"San Antonio-New Braunfels, TX",2763006,24,0
+41700,48019,"Bandera County, TX",22830,48,TX,41700_TX,790.994,"San Antonio-New Braunfels, TX",2763006,24,0
+41700,48029,"Bexar County, TX",2127737,48,TX,41700_TX,1240.36,"San Antonio-New Braunfels, TX",2763006,24,0
+41700,48091,"Comal County, TX",201628,48,TX,41700_TX,559.537,"San Antonio-New Braunfels, TX",2763006,24,0
+41700,48187,"Guadalupe County, TX",195166,48,TX,41700_TX,711.252,"San Antonio-New Braunfels, TX",2763006,24,0
+41700,48259,"Kendall County, TX",51828,48,TX,41700_TX,662.454,"San Antonio-New Braunfels, TX",2763006,24,0
+41700,48325,"Medina County, TX",55619,48,TX,41700_TX,1325.361,"San Antonio-New Braunfels, TX",2763006,24,0
+41700,48493,"Wilson County, TX",55415,48,TX,41700_TX,803.735,"San Antonio-New Braunfels, TX",2763006,24,0
+41740,06073,"San Diego County, CA",3298799,06,CA,41740_CA,4210.462,"San Diego-Chula Vista-Carlsbad, CA",3298799,18,0
+41860,06001,"Alameda County, CA",1649060,06,CA,41860_CA,737.459,"San Francisco-Oakland-Fremont, CA",4648486,13,0
+41860,06013,"Contra Costa County, CA",1172607,06,CA,41860_CA,716.897,"San Francisco-Oakland-Fremont, CA",4648486,13,0
+41860,06075,"San Francisco County, CA",827526,06,CA,41860_CA,46.685,"San Francisco-Oakland-Fremont, CA",4648486,13,0
+41860,06081,"San Mateo County, CA",742893,06,CA,41860_CA,448.62,"San Francisco-Oakland-Fremont, CA",4648486,13,0
+41860,06041,"Marin County, CA",256400,06,CA,41860_CA,520.141,"San Francisco-Oakland-Fremont, CA",4648486,13,0
+41940,06069,"San Benito County, CA",69159,06,CA,41940_CA,1388.652,"San Jose-Sunnyvale-Santa Clara, CA",1995484,36,0
+41940,06085,"Santa Clara County, CA",1926325,06,CA,41940_CA,1291.084,"San Jose-Sunnyvale-Santa Clara, CA",1995484,36,1
+42660,53061,"Snohomish County, WA",864113,53,WA,42660_WA,2086.515,"Seattle-Tacoma-Bellevue, WA",4145494,15,0
+42660,53033,"King County, WA",2340211,53,WA,42660_WA,2115.696,"Seattle-Tacoma-Bellevue, WA",4145494,15,1
+42660,53053,"Pierce County, WA",941170,53,WA,42660_WA,1668.004,"Seattle-Tacoma-Bellevue, WA",4145494,15,0
+45300,12103,"Pinellas County, FL",965870,12,FL,45300_FL,273.789,"Tampa-St. Petersburg-Clearwater, FL",3424560,17,0
+45300,12053,"Hernando County, FL",218150,12,FL,45300_FL,472.967,"Tampa-St. Petersburg-Clearwater, FL",3424560,17,0
+45300,12057,"Hillsborough County, FL",1581426,12,FL,45300_FL,1022.537,"Tampa-St. Petersburg-Clearwater, FL",3424560,17,0
+45300,12101,"Pasco County, FL",659114,12,FL,45300_FL,746.606,"Tampa-St. Petersburg-Clearwater, FL",3424560,17,0
+47260,37029,"Camden County, NC",11184,37,NC,47260_NC,240.326,"Virginia Beach-Chesapeake-Norfolk, VA-NC",1794278,37,0
+47260,37053,"Currituck County, NC",32278,37,NC,47260_NC,261.91,"Virginia Beach-Chesapeake-Norfolk, VA-NC",1794278,37,0
+47260,37073,"Gates County, NC",10299,37,NC,47260_NC,340.612,"Virginia Beach-Chesapeake-Norfolk, VA-NC",1794278,37,0
+47260,51073,"Gloucester County, VA",40154,51,VA,47260_VA,217.81,"Virginia Beach-Chesapeake-Norfolk, VA-NC",1794278,37,0
+47260,51093,"Isle of Wight County, VA",40942,51,VA,47260_VA,315.685,"Virginia Beach-Chesapeake-Norfolk, VA-NC",1794278,37,0
+47260,51095,"James City County, VA",82797,51,VA,47260_VA,142.298,"Virginia Beach-Chesapeake-Norfolk, VA-NC",1794278,37,0
+47260,51115,"Mathews County, VA",8602,51,VA,47260_VA,85.911,"Virginia Beach-Chesapeake-Norfolk, VA-NC",1794278,37,0
+47260,51181,"Surry County, VA",6579,51,VA,47260_VA,278.949,"Virginia Beach-Chesapeake-Norfolk, VA-NC",1794278,37,0
+47260,51199,"York County, VA",71410,51,VA,47260_VA,104.701,"Virginia Beach-Chesapeake-Norfolk, VA-NC",1794278,37,0
+47260,51550,"Chesapeake city, VA",254997,51,VA,47260_VA,338.456,"Virginia Beach-Chesapeake-Norfolk, VA-NC",1794278,37,0
+47260,51650,"Hampton city, VA",137596,51,VA,47260_VA,51.461,"Virginia Beach-Chesapeake-Norfolk, VA-NC",1794278,37,0
+47260,51700,"Newport News city, VA",183056,51,VA,47260_VA,68.996,"Virginia Beach-Chesapeake-Norfolk, VA-NC",1794278,37,0
+47260,51710,"Norfolk city, VA",231105,51,VA,47260_VA,53.275,"Virginia Beach-Chesapeake-Norfolk, VA-NC",1794278,37,0
+47260,51735,"Poquoson city, VA",12854,51,VA,47260_VA,15.357,"Virginia Beach-Chesapeake-Norfolk, VA-NC",1794278,37,0
+47260,51740,"Portsmouth city, VA",96482,51,VA,47260_VA,33.301,"Virginia Beach-Chesapeake-Norfolk, VA-NC",1794278,37,0
+47260,51800,"Suffolk city, VA",103105,51,VA,47260_VA,399.167,"Virginia Beach-Chesapeake-Norfolk, VA-NC",1794278,37,0
+47260,51810,"Virginia Beach city, VA",454808,51,VA,47260_VA,244.72,"Virginia Beach-Chesapeake-Norfolk, VA-NC",1794278,37,0
+47260,51830,"Williamsburg city, VA",16030,51,VA,47260_VA,8.938,"Virginia Beach-Chesapeake-Norfolk, VA-NC",1794278,37,0
+47900,51013,"Arlington County, VA",239807,51,VA,47900_VA,25.997,"Washington-Arlington-Alexandria, DC-VA-MD-WV",6436489,7,0
+47900,51043,"Clarke County, VA",15598,51,VA,47900_VA,175.958,"Washington-Arlington-Alexandria, DC-VA-MD-WV",6436489,7,0
+47900,51047,"Culpeper County, VA",56125,51,VA,47900_VA,379.179,"Washington-Arlington-Alexandria, DC-VA-MD-WV",6436489,7,0
+47900,51059,"Fairfax County, VA",1160925,51,VA,47900_VA,391.02,"Washington-Arlington-Alexandria, DC-VA-MD-WV",6436489,7,0
+47900,51061,"Fauquier County, VA",75865,51,VA,47900_VA,647.994,"Washington-Arlington-Alexandria, DC-VA-MD-WV",6436489,7,0
+47900,51107,"Loudoun County, VA",443380,51,VA,47900_VA,515.737,"Washington-Arlington-Alexandria, DC-VA-MD-WV",6436489,7,0
+47900,51153,"Prince William County, VA",497003,51,VA,47900_VA,335.255,"Washington-Arlington-Alexandria, DC-VA-MD-WV",6436489,7,0
+47900,51157,"Rappahannock County, VA",7479,51,VA,47900_VA,266.372,"Washington-Arlington-Alexandria, DC-VA-MD-WV",6436489,7,0
+47900,51177,"Spotsylvania County, VA",152021,51,VA,47900_VA,401.968,"Washington-Arlington-Alexandria, DC-VA-MD-WV",6436489,7,0
+47900,51179,"Stafford County, VA",168919,51,VA,47900_VA,268.497,"Washington-Arlington-Alexandria, DC-VA-MD-WV",6436489,7,0
+47900,51187,"Warren County, VA",42461,51,VA,47900_VA,214.572,"Washington-Arlington-Alexandria, DC-VA-MD-WV",6436489,7,0
+47900,51510,"Alexandria city, VA",159102,51,VA,47900_VA,14.935,"Washington-Arlington-Alexandria, DC-VA-MD-WV",6436489,7,0
+47900,51600,"Fairfax city, VA",26340,51,VA,47900_VA,6.241,"Washington-Arlington-Alexandria, DC-VA-MD-WV",6436489,7,0
+47900,51610,"Falls Church city, VA",15034,51,VA,47900_VA,2.046,"Washington-Arlington-Alexandria, DC-VA-MD-WV",6436489,7,0
+47900,51630,"Fredericksburg city, VA",29992,51,VA,47900_VA,10.45,"Washington-Arlington-Alexandria, DC-VA-MD-WV",6436489,7,0
+47900,51683,"Manassas city, VA",43616,51,VA,47900_VA,9.843,"Washington-Arlington-Alexandria, DC-VA-MD-WV",6436489,7,0
+47900,51685,"Manassas Park city, VA",16611,51,VA,47900_VA,3.034,"Washington-Arlington-Alexandria, DC-VA-MD-WV",6436489,7,0
+47900,54037,"Jefferson County, WV",61264,54,WV,47900_WV,209.296,"Washington-Arlington-Alexandria, DC-VA-MD-WV",6436489,7,0
+47900,24021,"Frederick County, MD",299317,24,MD,47900_MD,660.625,"Washington-Arlington-Alexandria, DC-VA-MD-WV",6436489,7,0
+47900,24031,"Montgomery County, MD",1082273,24,MD,47900_MD,493.145,"Washington-Arlington-Alexandria, DC-VA-MD-WV",6436489,7,0
+47900,11001,"District of Columbia, DC",702250,11,DC,47900_DC,61.126,"Washington-Arlington-Alexandria, DC-VA-MD-WV",6436489,7,0
+47900,24017,"Charles County, MD",174478,24,MD,47900_MD,457.819,"Washington-Arlington-Alexandria, DC-VA-MD-WV",6436489,7,0
+47900,24033,"Prince George's County, MD",966629,24,MD,47900_MD,482.595,"Washington-Arlington-Alexandria, DC-VA-MD-WV",6436489,7,0
