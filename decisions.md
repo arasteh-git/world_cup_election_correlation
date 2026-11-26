@@ -26,7 +26,9 @@ Restricting the sample to large metros means host places are compared with other
 
 **The whole metro counts as treated, not only the stadium's county (Claude).** Fans, fan zones and media coverage spread across a metro. The New York piece is treated even though MetLife Stadium is in New Jersey. `stadium_in_piece` marks the piece with the stadium if you want the narrower definition.
 
-**San Jose vs San Francisco (Claude).** Levi's Stadium is in Santa Clara County, which the Census places in the San Jose metro, so San Jose is the host. FIFA calls the venue "San Francisco Bay Area", and the fan festival was in San Francisco. `host_metro_incl_sf` also marks San Francisco as a host, for a robustness check.
+**San Jose and San Francisco are both hosts (you).** Levi's Stadium is in Santa Clara County, which the Census places in the San Jose metro. FIFA calls the venue "San Francisco Bay Area", and the fan festival was in San Francisco, so the Bay Area's exposure covers both metros. Both get `host_metro` = 1 and `games_metro` = 6, giving 12 host metros and 18 host pieces. `stadium_in_piece` is 1 for San Jose only. `host_metro_excl_sf` treats San Jose as the only host, for a robustness check.
+
+When you add up games across metros, the venue's 6 matches appear twice, so the sum is 84 instead of 78. Use `data/reference/venues.csv` for the true total.
 
 **Not modeled (you).** Team base camps, which national teams played where, and fan festivals. These are too much work for a first pass.
 
@@ -41,9 +43,11 @@ Restricting the sample to large metros means host places are compared with other
 - **Two Senate races in one state** (Oklahoma 2022, California 2022). We use the regular full-term race and exclude the special.
 - **Georgia 2022.** We use the November general election, not the December runoff, to match the date of every other state's election.
 
-**Candidates counted as Democrats.**
-- Nebraska 2026 Senate: Dan Osborn (independent) counts as D (you).
-- Utah 2022 Senate: Evan McMullin (independent, no Democrat on the ballot) counts as D. This applies your Osborn rule by analogy (Claude); confirm or reverse it.
+**Candidates counted as Democrats.** In each of these races, no Democrat was on the ballot and an independent was the main opponent of the Republican.
+- Nebraska 2026 Senate: Dan Osborn (you).
+- Idaho 2026 Senate: Todd Achilles (you). The other independent in that race, Natalie Fleming, counts as "other".
+- South Dakota 2026 Senate: Brian Bengs (you).
+- Utah 2022 Senate: Evan McMullin. This applies the same rule by analogy (Claude).
 
 **Ranked-choice states, Maine and Alaska (you).** Use the final-round margin if it's available, otherwise the first round. County-level data are first-round only. Final-round tallies are usually published statewide only, so the state-level analysis can use them if you add them by hand.
 
@@ -67,7 +71,7 @@ All controls come from the ACS 2020–2024 5-year estimates. For metro-state pie
 | `pct_bachelors_plus` | bachelor's degree or higher, age 25+ | you |
 | `pct_graduate_plus` | master's, professional or doctorate, age 25+ | you; Claude included professional degrees and doctorates in "master's or higher" |
 | `median_hh_income` | median household income | you |
-| `pct_white_nh`, `pct_black_nh`, `pct_asian_nh`, `pct_hispanic`, `pct_other_nh` | mutually exclusive shares; Hispanic of any race | you, see open question 1 |
+| `pct_white_nh`, `pct_black_nh`, `pct_asian_nh`, `pct_hispanic`, `pct_other_nh` | mutually exclusive shares; Hispanic of any race | you, see the open question |
 
 `pct_graduate_plus` is a subset of `pct_bachelors_plus`, so the two move together. With both in the model, read the graduate coefficient as the effect of more graduate degrees at a fixed bachelor's-or-higher share.
 
@@ -89,7 +93,7 @@ This follows the evidence-grading approach in So (2026), "It Is Not a Style, It 
 
 - Every estimate states its design, its N (pieces, and how many are hosts), the effect size in percentage points, and a 95% confidence interval.
 - Every claim is labeled as one of: **supported** (survives the robustness checks and the placebo), **suggestive** (right sign, wide interval or fragile), or **not supported**.
-- A finding is never stated more strongly than its design allows. With 11 host metros, "we cannot rule out effects of up to X points" is often the honest summary.
+- A finding is never stated more strongly than its design allows. With 12 host metros, "we cannot rule out effects of up to X points" is often the honest summary.
 - Write-ups use plain prose and say each thing once, with no stock phrases or reframing constructions.
 
 ## Open questions
@@ -100,6 +104,7 @@ This follows the evidence-grading approach in So (2026), "It Is Not a Style, It 
    - Four groups × three cutoffs is 12 nested, highly correlated dummies on about 70 units.
 
    If you want a categorical version, use one variable for the largest group, or one cutoff per group. Leave one category out either way.
-2. **Idaho and South Dakota 2026 Senate.** Neither race had a Democrat. Todd Achilles (ID) and Brian Bengs (SD) ran as independents. Should they count as D, like Osborn? This affects only the state-level analysis.
-3. **Utah 2022 McMullin as D.** Confirm (see above).
-4. **Official vs unofficial 2026 results.** Do you want to wait for certified results for every state, or use the latest available counts and note the date?
+
+## Resolved
+
+- **2026 results: use the counts available now (you).** By Nov 26 almost all ballots are counted, and certified totals should differ only slightly. Every write-up states the date of the counts used. The pushbuild data is dated 2026-11-06; hand-collected states carry their own retrieval date.

@@ -43,7 +43,7 @@ GOVERNOR = {
 }
 RCV = {"AK", "ME"}  # county-level data is first-round only; see decisions.md
 # Independent candidates treated as the Democratic candidate (no Democrat on the ballot; see decisions.md)
-AS_DEM = {(2026, "NE"): ["OSBORN"], (2022, "UT"): ["MCMULLIN"]}
+AS_DEM = {(2026, "NE"): ["OSBORN"], (2026, "ID"): ["ACHILLES"], (2026, "SD"): ["BENGS"], (2022, "UT"): ["MCMULLIN"]}
 # Data corrections: source files with a missing or wrong party label for a major-party nominee
 PARTY_FIX = {(2022, "NM"): {"LUJAN GRISHAM": "D", "RONCHETTI": "R"},   # MEDSL NM has no party column values
              (2022, "WY"): {"LIVINGSTON": "D"}}                         # MEDSL labels the Democratic nominee LIBERTARIAN

@@ -10,7 +10,9 @@ How to go from the data in this repo to results. The data is collected and clean
 | 2022 (statewide race) | 66 of 71 | Indiana pieces partly missing (MEDSL file incomplete); DC has no D-vs-R race |
 | 2026 (statewide race) | 31 of 71 | 21 states with metro pieces have no county data yet, and NJ, MI, KS and MO are partial; see step 1 |
 
-Of the 11 host metros, Dallas, Houston, Miami, Atlanta, Seattle and the Pennsylvania piece of Philadelphia are complete for 2026. New York, Los Angeles, San Jose, Boston and Kansas City are not, and neither are the New Jersey, Delaware and Maryland pieces of Philadelphia.
+Of the 12 host metros, Dallas, Houston, Miami, Atlanta, Seattle and the Pennsylvania piece of Philadelphia are complete for 2026. New York, Los Angeles, San Jose, San Francisco, Boston and Kansas City are not, and neither are the New Jersey, Delaware and Maryland pieces of Philadelphia.
+
+We use the latest available 2026 counts, not certified results (see `decisions.md`). Record the date of every count you use.
 
 ## Files
 
@@ -18,7 +20,7 @@ Of the 11 host metros, Dallas, Houston, Miami, Atlanta, Seattle and the Pennsylv
 
 | File | One row per | What's in it |
 |---|---|---|
-| `metro_pieces.csv` | metro-state piece (71) | `piece_id`, metro name and rank, population, land area, `pop_density_sqmi`, `share_of_metro_pop`, `host_metro`, `games_metro`, `stadium_in_piece`, `host_metro_incl_sf` |
+| `metro_pieces.csv` | metro-state piece (71) | `piece_id`, metro name and rank, population, land area, `pop_density_sqmi`, `share_of_metro_pop`, `host_metro`, `games_metro`, `stadium_in_piece`, `host_metro_excl_sf` |
 | `metro_counties.csv` | county in a top-50 metro (420) | county → `piece_id` crosswalk, county population, `stadium_in_county` |
 | `acs_pieces.csv` | piece | income, education and race shares (ACS 2020–2024) |
 | `states.csv`, `acs_states.csv` | state + DC | `host_state`, `games_state`, `host_metro_in_state`, ACS controls |
@@ -40,22 +42,22 @@ Of the 11 host metros, Dallas, Houston, Miami, Atlanta, Seattle and the Pennsylv
 
 Do this before any 2026 analysis. Work in priority order.
 
-1. **Refresh the automatic source first.** The pushbuild repo says it will update after certification:
+1. **Pull the latest version of the automatic source first,** in case it has added states since Nov 6:
    `git -C data/raw/results_2026/us-2026-election-results pull`
    Then rerun scripts 03 and 04 and check `piece_coverage.csv` again.
-2. **Collect what is still missing from each state's official results page** (certified canvass or statement of vote). Save each state as `data/raw/manual_2026/<st>.csv` with the columns `state,level,county,contest,candidate,party,votes`:
+2. **Collect what is still missing from each state's official results page.** Use the latest posted counts, certified or not, and note the date you retrieved them. Save each state as `data/raw/manual_2026/<st>.csv` with the columns `state,level,county,contest,candidate,party,votes`:
    - `level` is `county` for county rows, plus one set of `state` rows with statewide totals.
    - `contest` must name the race, e.g. "U.S. Senate" or "Governor". For House states, include the district number, e.g. "U.S. House District 5".
    - The script reads that file instead of the pushbuild one, then checks that the county rows add up to the statewide rows.
 
    Priority order:
-   - **Host-metro states:** CA (governor), NY (governor), NJ (Senate), MA (Senate), NH (Senate), KS (Senate), MO (House; only Jackson and Clay counties are missing, both in MO-5), DE (Senate), MD (governor).
-   - **Other states with metro pieces:** IL, AZ, MI, WI, NV, OR, KY, TN, MS, OK, UT, AL, RI, CT, DC, WV. California also covers Riverside, San Francisco, San Diego, Sacramento and Fresno.
+   - **Host-metro states:** CA (governor; covers LA, San Jose and San Francisco), NY (governor), NJ (Senate), MA (Senate), NH (Senate), KS (Senate), MO (House; only Jackson and Clay counties are missing, both in MO-5), DE (Senate), MD (governor).
+   - **Other states with metro pieces:** IL, AZ, MI, WI, NV, OR, KY, TN, MS, OK, UT, AL, RI, CT, DC, WV. The California file also covers Riverside, San Diego, Sacramento and Fresno.
    - **Statewide totals only, for the state-level analysis:** every state with `state_total = False` in `coverage_2026.csv`.
 3. **Ranked-choice states (ME, AK):** add the final-round statewide totals if they are published. County data stay first-round.
 4. **Indiana 2022:** collect county-level 2022 Senate results (Young vs McDermott) from the Indiana Election Division. Save them as `data/raw/manual_2022/in.csv` with the columns `county,candidate,party,votes`.
 5. Rerun `03_build_elections.py` and `04_check_coverage.py`. Write down the date of the counts you used.
-6. Answer the open questions at the bottom of `decisions.md`, especially the race-variable coding.
+6. Settle the open question at the bottom of `decisions.md`: whether to code race as shares or as categories.
 
 You can run the analysis on the complete pieces now, as a dry run. Label those results preliminary, because the missing pieces are not missing at random: most are hosts or are in large blue states.
 
@@ -71,7 +73,7 @@ You can run the analysis on the complete pieces now, as a dry run. Label those r
    - For each year, `rest_of_state = state totals − piece totals`, and `rel_margin_YYYY = margin_piece − margin_rest_of_state`.
    - `rel_swing = rel_margin_2026 − rel_margin_2024`, and a second version against 2022.
    - Subtract the piece from the state total first. Otherwise large pieces, such as LA at about a third of California, are partly compared with themselves.
-7. If you code race as categories (open question 1 in `decisions.md`), build them here.
+7. If you code race as categories (the open question in `decisions.md`), build them here.
 8. Check the table: number of rows, number of hosts, no missing values in the model variables. Look at the margins of a few metros you know.
 
 ## Step 3: models
@@ -87,7 +89,7 @@ Use weighted least squares with `weights = total_votes_2026`. Use heteroskedasti
 **C. Dose:** replace `host_metro` with `games_metro`. Its scale is matches. Expect little difference from A, because game counts barely vary (6 to 9).
 
 **D. Robustness, run on A and B:**
-- Swap in `host_metro_incl_sf`.
+- Swap in `host_metro_excl_sf` (San Jose as the only Bay Area host).
 - Drop pieces with `share_of_metro_pop < 0.05`.
 - Only `stadium_in_piece == 1` treated, with the other host pieces dropped.
 - Leave one host metro out at a time.

@@ -108,7 +108,7 @@ year,state_abbr,race,dem_votes,rep_votes,total_votes,source,notes
 2026,FL,senate,3974148,4211455,8280268,"pushbuild/us-2026-election-results (unofficial, as of 2026-11-06)",
 2026,GA,senate,2466695,1712586,4179281,"pushbuild/us-2026-election-results (unofficial, as of 2026-11-06)",
 2026,IA,senate,682095,627463,1353147,"pushbuild/us-2026-election-results (unofficial, as of 2026-11-06)",
-2026,ID,senate,0,401778,710724,"pushbuild/us-2026-election-results (unofficial, as of 2026-11-06)",no Democratic candidate in this race (decision needed)
+2026,ID,senate,238342,401778,710724,"pushbuild/us-2026-election-results (unofficial, as of 2026-11-06)",independent ['ACHILLES'] counted as D
 2026,IN,house_contested,993821,924234,1934393,"pushbuild/us-2026-election-results (unofficial, as of 2026-11-06)",9 of 9 districts contested by both D and R
 2026,LA,senate,720111,745961,1466072,"pushbuild/us-2026-election-results (unofficial, as of 2026-11-06)",
 2026,MN,senate,1520571,1233465,2831418,"pushbuild/us-2026-election-results (unofficial, as of 2026-11-06)",
@@ -120,7 +120,7 @@ year,state_abbr,race,dem_votes,rep_votes,total_votes,source,notes
 2026,OK,senate,439522,639860,1118730,"pushbuild/us-2026-election-results (unofficial, as of 2026-11-06)",
 2026,PA,governor,3012327,1908513,4985374,"pushbuild/us-2026-election-results (unofficial, as of 2026-11-06)",
 2026,SC,senate,1043712,951896,2040895,"pushbuild/us-2026-election-results (unofficial, as of 2026-11-06)",
-2026,SD,senate,0,184589,305102,"pushbuild/us-2026-election-results (unofficial, as of 2026-11-06)",no Democratic candidate in this race (decision needed)
+2026,SD,senate,120513,184589,305102,"pushbuild/us-2026-election-results (unofficial, as of 2026-11-06)",independent ['BENGS'] counted as D
 2026,TX,senate,5444982,4249373,9889704,"pushbuild/us-2026-election-results (unofficial, as of 2026-11-06)",
 2026,VA,senate,2198062,1380078,3587658,"pushbuild/us-2026-election-results (unofficial, as of 2026-11-06)",
 2026,VT,governor,283262,324094,618098,"pushbuild/us-2026-election-results (unofficial, as of 2026-11-06)",

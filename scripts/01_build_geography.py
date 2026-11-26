@@ -49,12 +49,14 @@ pieces = (counties.groupby(["piece_id", "cbsa", "metro_name", "metro_rank", "met
                n_counties=("county_fips", "size"), stadium_in_piece=("stadium_in_county", "max")))
 pieces["pop_density_sqmi"] = pieces.piece_pop2024 / pieces.land_sqmi
 pieces["share_of_metro_pop"] = pieces.piece_pop2024 / pieces.metro_pop2024
-pieces["host_metro"] = pieces.cbsa.isin(venues.cbsa).astype(int)
-pieces["games_metro"] = pieces.cbsa.map(metro_games).fillna(0).astype(int)
-# Levi's Stadium sits in the San Jose CBSA; FIFA brands the venue "San Francisco Bay Area".
-# host_metro_incl_sf also treats the San Francisco CBSA as a host, for a robustness check.
-SF_CBSA = "41860"
-pieces["host_metro_incl_sf"] = (pieces.host_metro.astype(bool) | (pieces.cbsa == SF_CBSA)).astype(int)
+# Levi's Stadium sits in the San Jose CBSA; FIFA brands the venue "San Francisco Bay Area" and the fan festival
+# was in San Francisco. Both metros count as hosts and both get the venue's 6 matches (see decisions.md).
+SHARED_HOST = {"41860": "41940"}   # San Francisco CBSA -> San Jose CBSA
+host_cbsas = set(venues.cbsa) | set(SHARED_HOST)
+pieces["host_metro"] = pieces.cbsa.isin(host_cbsas).astype(int)
+pieces["games_metro"] = pieces.cbsa.map(lambda c: metro_games.get(SHARED_HOST.get(c, c), 0)).astype(int)
+# Robustness check: San Jose only, as the Census geography alone would assign it.
+pieces["host_metro_excl_sf"] = (pieces.host_metro.astype(bool) & ~pieces.cbsa.isin(SHARED_HOST)).astype(int)
 pieces = pieces.sort_values(["metro_rank", "piece_pop2024"], ascending=[True, False])
 pieces.to_csv(PROC / "metro_pieces.csv", index=False)
 
@@ -69,4 +71,4 @@ states["host_metro_in_state"] = states.state_abbr.isin(host_piece_states).astype
 states.to_csv(PROC / "states.csv", index=False)
 
 print(f"{len(metros)} metros, {len(pieces)} metro-state pieces, {len(counties)} counties")
-print(f"host metros: {pieces[pieces.host_metro==1].cbsa.nunique()}, host pieces: {pieces.host_metro.sum()}, games: {venues.games.sum()}")
+print(f"host metros: {pieces[pieces.host_metro==1].cbsa.nunique()}, host pieces: {pieces.host_metro.sum()}, venue games: {venues.games.sum()}")

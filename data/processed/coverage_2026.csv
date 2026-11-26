@@ -11,7 +11,7 @@ DC,house_contested,False,0,0,1,False,,,no file in pushbuild repo,True
 FL,senate,False,201,67,67,True,,False,,False
 GA,senate,False,318,159,159,True,,False,,False
 HI,governor,False,0,0,5,False,,,no file in pushbuild repo,True
-ID,senate,False,176,44,44,True,,True,,False
+ID,senate,False,176,44,44,True,,False,,False
 IL,senate,False,0,0,102,False,,False,,True
 IN,house_contested,False,283,92,92,True,,False,,False
 IA,senate,False,396,99,99,True,,False,,False
@@ -40,7 +40,7 @@ OR,senate,False,0,0,36,False,,,no file in pushbuild repo,True
 PA,governor,False,201,67,67,True,,False,,False
 RI,senate,False,0,0,5,False,,False,,True
 SC,senate,False,230,46,46,True,,False,,False
-SD,senate,False,0,0,66,True,,True,,True
+SD,senate,False,0,0,66,True,,False,,True
 TN,senate,False,0,0,95,False,,,no file in pushbuild repo,True
 TX,senate,False,1778,254,254,True,,False,,False
 UT,house_contested,False,0,0,29,False,,False,,True
