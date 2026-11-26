@@ -1,0 +1,105 @@
+# Decisions
+
+What we chose and why. "You" means a choice you made; "Claude" means a choice I made while building the data, which you can overturn. Open questions are at the bottom.
+
+## Research question and theory
+
+**Question.** Did hosting 2026 World Cup matches shift a place's vote in the November 2026 midterms?
+
+**Theory (you).** Contact with fans and teams from around the world makes residents less receptive to nationalist politics. The predicted sign is a shift toward Democrats in host places, relative to comparable places that did not host.
+
+**A competing explanation the design cannot rule out.** Immigration enforcement or heavy security around the games could also move votes away from Republicans, through backlash instead of openness. Both predict the same sign, so a positive result supports "hosting moved votes" more strongly than it supports the openness mechanism.
+
+## Unit of analysis
+
+**Metro-state pieces of the 50 largest metro areas (you, details by Claude).** We rank metros by the Census Vintage 2024 population estimates, using the July 2023 metro delineations. Metros that cross state lines are split by state, because each side votes in a different statewide race. Kansas City, for example, becomes `28140_MO` and `28140_KS`. That gives 71 pieces. Election results are reported by county, so each piece is the sum of its counties.
+
+Restricting the sample to large metros means host places are compared with other big metros rather than with rural counties. Host metros are large by construction, so a comparison with all counties would mostly pick up differences between cities and the rest of the country.
+
+**Some pieces are tiny.** The Maryland piece of Philadelphia is 1.7% of that metro. `share_of_metro_pop` in `metro_pieces.csv` lets you drop small pieces as a robustness check.
+
+**State-level analysis (you).** This is secondary. One stadium in a state of 39 million dilutes any effect, and five states have no statewide race in 2026.
+
+## Treatment
+
+**Host indicator plus a separate games count (you).** `host_metro` = 1 for every piece of a metro that contains a stadium. `games_metro` keeps the match count (78 US matches in total) for later dose-response work.
+
+**The whole metro counts as treated, not only the stadium's county (Claude).** Fans, fan zones and media coverage spread across a metro. The New York piece is treated even though MetLife Stadium is in New Jersey. `stadium_in_piece` marks the piece with the stadium if you want the narrower definition.
+
+**San Jose vs San Francisco (Claude).** Levi's Stadium is in Santa Clara County, which the Census places in the San Jose metro, so San Jose is the host. FIFA calls the venue "San Francisco Bay Area", and the fan festival was in San Francisco. `host_metro_incl_sf` also marks San Francisco as a host, for a robustness check.
+
+**Not modeled (you).** Team base camps, which national teams played where, and fan festivals. These are too much work for a first pass.
+
+## Outcome and baselines
+
+**Statewide race rule (you).** Use the U.S. Senate race. If there is no Senate race that year, use governor. If there is neither, sum all U.S. House races, dropping uncontested ones.
+
+- **"Uncontested" (Claude).** A district counts only if both a Democrat and a Republican received votes. This also drops D-vs-D and R-vs-R top-two races in California and Washington, which have no D-vs-R margin.
+- **States using House votes in 2026:** IN, MO, ND, UT, WA, DC.
+- **States using House votes in 2022:** DE, MS, MT, NJ, VA, WV. DC had no Republican in 2022, so it has no 2022 baseline.
+- **Fallback (Claude).** If the chosen race has no D-vs-R matchup, the next race in the rule is used. This only came up for DC.
+- **Two Senate races in one state** (Oklahoma 2022, California 2022). We use the regular full-term race and exclude the special.
+- **Georgia 2022.** We use the November general election, not the December runoff, to match the date of every other state's election.
+
+**Candidates counted as Democrats.**
+- Nebraska 2026 Senate: Dan Osborn (independent) counts as D (you).
+- Utah 2022 Senate: Evan McMullin (independent, no Democrat on the ballot) counts as D. This applies your Osborn rule by analogy (Claude); confirm or reverse it.
+
+**Ranked-choice states, Maine and Alaska (you).** Use the final-round margin if it's available, otherwise the first round. County-level data are first-round only. Final-round tallies are usually published statewide only, so the state-level analysis can use them if you add them by hand.
+
+**California 2026 governor (you).** The general election was D vs R, so it stays in the sample.
+
+**Margin in percentage points, weighted by total votes (you agreed).** Margin = (D − R) / total votes. Raw D − R vote counts would change mechanically with turnout, which drops between a presidential year and a midterm, and they would let Los Angeles dominate the fit. Weighting a percentage margin by total votes gives large places more influence without those problems.
+
+**Baselines (you).** The 2024 presidential margin is the main baseline, because it is the same race everywhere. The 2022 margin from the same race rule is the secondary baseline. In some states the 2022 race is a different office from the 2026 race. The relative-to-state outcome below absorbs most of that.
+
+**Two analyses (you).**
+1. **Overall:** 2026 margin on the 2024 and 2022 margins, host indicator and controls.
+2. **Relative to state:** the piece's margin minus the rest of its state's margin in the same race, in 2026 compared with the baseline year. Candidate quality, office type and statewide mood affect the piece and the rest of its state alike, so they cancel out.
+
+## Controls
+
+All controls come from the ACS 2020–2024 5-year estimates. For metro-state pieces we use Census's own state-metro geography (summary level 320), so the medians are exact rather than averages of county medians.
+
+| Variable | Definition | Decided by |
+|---|---|---|
+| `pop_density_sqmi` | 2024 population estimate / land area (Census Gazetteer) | you |
+| `pct_bachelors_plus` | bachelor's degree or higher, age 25+ | you |
+| `pct_graduate_plus` | master's, professional or doctorate, age 25+ | you; Claude included professional degrees and doctorates in "master's or higher" |
+| `median_hh_income` | median household income | you |
+| `pct_white_nh`, `pct_black_nh`, `pct_asian_nh`, `pct_hispanic`, `pct_other_nh` | mutually exclusive shares; Hispanic of any race | you, see open question 1 |
+
+`pct_graduate_plus` is a subset of `pct_bachelors_plus`, so the two move together. With both in the model, read the graduate coefficient as the effect of more graduate degrees at a fixed bachelor's-or-higher share.
+
+## Data sources and the fixes applied
+
+| Year | Source | Fixes |
+|---|---|---|
+| 2024 | tonmcg county presidential results (AP-based) | none needed; Connecticut is already in planning regions |
+| 2022 | MIT Election Lab (MEDSL) precinct returns, summed to counties | dropped county-total rows mixed into precinct rows (NJ, ID); dropped junk "candidate" rows (NY, MI); used TOTAL rows where both totals and vote-mode rows existed (AZ, GA); fixed party labels (MN DFL, ND Dem-NPL, NM missing parties, WY nominee mislabeled); fusion voting (NY, CT) counts every party line toward the candidate's major party; CT towns mapped to the new planning regions with the Census crosswalk |
+| 2022 | California Secretary of State | MEDSL's CA file is cut off at Excel's 1,048,575-row limit and has no Senate rows |
+| 2022 | OpenElections TN and MI | MEDSL's TN file has no governor rows; MEDSL's MI file has duplicate and junk rows |
+| 2026 | pushbuild/us-2026-election-results | unofficial results as of 2026-11-06; Kansas City, MO (a separate election authority) added to Jackson County; county rows dropped wherever they do not add up to the statewide row (MO-5: Jackson and Clay counties) |
+
+**Validation.** 2022 statewide D and R shares match the certified results to within about 0.2 points in every state checked. Indiana's 2022 MEDSL file covers only 39 of 92 counties, so Indiana has no 2022 state total and its metro pieces are partly missing.
+
+## How results are reported
+
+This follows the evidence-grading approach in So (2026), "It Is Not a Style, It Is a Register":
+
+- Every estimate states its design, its N (pieces, and how many are hosts), the effect size in percentage points, and a 95% confidence interval.
+- Every claim is labeled as one of: **supported** (survives the robustness checks and the placebo), **suggestive** (right sign, wide interval or fragile), or **not supported**.
+- A finding is never stated more strongly than its design allows. With 11 host metros, "we cannot rule out effects of up to X points" is often the honest summary.
+- Write-ups use plain prose and say each thing once, with no stock phrases or reframing constructions.
+
+## Open questions
+
+1. **Race variables: shares or threshold dummies?** You suggested dummies for White/Black/Asian/Hispanic above 30/40/50%. I recommend continuous shares, for three reasons:
+   - Cutoffs throw away information (a 49% and a 31% Hispanic piece look the same).
+   - The 30/40/50 cutoffs are arbitrary, and results can change depending on which one you pick.
+   - Four groups × three cutoffs is 12 nested, highly correlated dummies on about 70 units.
+
+   If you want a categorical version, use one variable for the largest group, or one cutoff per group. Leave one category out either way.
+2. **Idaho and South Dakota 2026 Senate.** Neither race had a Democrat. Todd Achilles (ID) and Brian Bengs (SD) ran as independents. Should they count as D, like Osborn? This affects only the state-level analysis.
+3. **Utah 2022 McMullin as D.** Confirm (see above).
+4. **Official vs unofficial 2026 results.** Do you want to wait for certified results for every state, or use the latest available counts and note the date?
