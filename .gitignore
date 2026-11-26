@@ -1,0 +1,10 @@
+# Raw downloads are large (MEDSL precinct files alone are ~2 GB) and can be re-fetched; see steps.md.
+data/raw/*
+# Hand-collected results are tracked, since they cannot be re-downloaded.
+!data/raw/manual_2022/
+!data/raw/manual_2026/
+# Personal notes
+scripts_guide.md
+.DS_Store
+__pycache__/
+.ipynb_checkpoints/
