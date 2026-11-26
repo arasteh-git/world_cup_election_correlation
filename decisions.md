@@ -16,6 +16,13 @@ What we chose and why. "You" means a choice you made; "Claude" means a choice I 
 
 Restricting the sample to large metros means host places are compared with other big metros rather than with rural counties. Host metros are large by construction, so a comparison with all counties would mostly pick up differences between cities and the rest of the country.
 
+**Excluded: Connecticut, DC and Indiana (you).** Their rows stay in the data with an `exclude_reason`, and every model filters them out. That leaves 65 pieces (18 hosts, 47 non-hosts) and 48 states.
+- **Connecticut** (Hartford): 2026 results are only available in the old counties, which don't match the planning regions used everywhere else.
+- **DC:** no 2026 data, and no D-vs-R race in 2022.
+- **Indiana** (Indianapolis, plus the Indiana pieces of Chicago, Cincinnati and Louisville): 2022 results are incomplete. Its 2024 and 2026 data are fine, but dropping it everywhere keeps one sample across all models.
+
+Cost: 2.7% of the population, no hosts, six comparison units. The comparison group's demographics and 2024 margin are unchanged after the cut (bachelor's+ 39.1% both ways, mean 2024 margin +2.0 both ways), so this mainly costs a little precision.
+
 **Some pieces are tiny.** The Maryland piece of Philadelphia is 1.7% of that metro. `share_of_metro_pop` in `metro_pieces.csv` lets you drop small pieces as a robustness check.
 
 **State-level analysis (you).** This is secondary. One stadium in a state of 39 million dilutes any effect, and five states have no statewide race in 2026.
@@ -83,7 +90,8 @@ All controls come from the ACS 2020–2024 5-year estimates. For metro-state pie
 | 2022 | MIT Election Lab (MEDSL) precinct returns, summed to counties | dropped county-total rows mixed into precinct rows (NJ, ID); dropped junk "candidate" rows (NY, MI); used TOTAL rows where both totals and vote-mode rows existed (AZ, GA); fixed party labels (MN DFL, ND Dem-NPL, NM missing parties, WY nominee mislabeled); fusion voting (NY, CT) counts every party line toward the candidate's major party; CT towns mapped to the new planning regions with the Census crosswalk |
 | 2022 | California Secretary of State | MEDSL's CA file is cut off at Excel's 1,048,575-row limit and has no Senate rows |
 | 2022 | OpenElections TN and MI | MEDSL's TN file has no governor rows; MEDSL's MI file has duplicate and junk rows |
-| 2026 | pushbuild/us-2026-election-results | unofficial results as of 2026-11-06; Kansas City, MO (a separate election authority) added to Jackson County; county rows dropped wherever they do not add up to the statewide row (MO-5: Jackson and Clay counties) |
+| 2026 | NYT results, as collected by `mike10010100/elections-2026` (`county_shifts.json`, `overview.json`), fetched 2026-11-26 | main source. The file stores D and R shares to 0.01 points with total votes, so vote counts are rebuilt as share × total. For House-vote states, every district is checked to have both a D and an R. Its independent share adds up all independents, so statewide totals for NE, ID and SD use candidate-level votes for the named independent only. Connecticut is in the old counties and can't be used for Hartford |
+| 2026 | pushbuild/us-2026-election-results (as of 2026-11-06) | fallback only, used when the NYT data lacks a state; currently none. Compared with the NYT data, it agrees within 0.05 points on average in most states, but it has stale counts (CO, WA), shifted county names (NC) and missing votes (MO-5, Miami County KS) |
 
 **Validation.** 2022 statewide D and R shares match the certified results to within about 0.2 points in every state checked. Indiana's 2022 MEDSL file covers only 39 of 92 counties, so Indiana has no 2022 state total and its metro pieces are partly missing.
 
@@ -107,4 +115,5 @@ This follows the evidence-grading approach in So (2026), "It Is Not a Style, It 
 
 ## Resolved
 
-- **2026 results: use the counts available now (you).** By Nov 26 almost all ballots are counted, and certified totals should differ only slightly. Every write-up states the date of the counts used. The pushbuild data is dated 2026-11-06; hand-collected states carry their own retrieval date.
+- **2026 results: use the counts available now (you).** By Nov 26 almost all ballots are counted, and certified totals should differ only slightly. Every write-up states the date of the counts used (2026-11-26 for the NYT-derived data).
+- **2026 source: NYT-derived data (you asked; Claude checked it).** AP's results require a paid license, so we use a public repo that collects NYT's county results. It is a secondary source with no license file. Vote counts are facts, and we cite both the NYT and the repo. We keep the raw files out of git and don't redistribute them.

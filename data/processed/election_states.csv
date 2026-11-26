@@ -99,29 +99,53 @@ year,state_abbr,race,dem_votes,rep_votes,total_votes,source,notes
 2024,WI,president,1668229,1697626,3415213,tonmcg/US_County_Level_Election_Results_08-24,sum of counties
 2024,WV,president,214309,533556,762390,tonmcg/US_County_Level_Election_Results_08-24,sum of counties
 2024,WY,president,69527,192633,266353,tonmcg/US_County_Level_Election_Results_08-24,sum of counties
-2026,AK,senate,102962,107171,213733,"pushbuild/us-2026-election-results (unofficial, as of 2026-11-06)","ranked-choice state, first-round votes"
-2026,AL,senate,758465,917860,1678372,"pushbuild/us-2026-election-results (unofficial, as of 2026-11-06)",
-2026,AR,senate,375823,480800,886111,"pushbuild/us-2026-election-results (unofficial, as of 2026-11-06)",
-2026,CA,governor,6307920,3363719,9671639,"pushbuild/us-2026-election-results (unofficial, as of 2026-11-06)",
-2026,CO,senate,1292180,761055,2142854,"pushbuild/us-2026-election-results (unofficial, as of 2026-11-06)",
-2026,DE,senate,240347,137764,378111,"pushbuild/us-2026-election-results (unofficial, as of 2026-11-06)",
-2026,FL,senate,3974148,4211455,8280268,"pushbuild/us-2026-election-results (unofficial, as of 2026-11-06)",
-2026,GA,senate,2466695,1712586,4179281,"pushbuild/us-2026-election-results (unofficial, as of 2026-11-06)",
-2026,IA,senate,682095,627463,1353147,"pushbuild/us-2026-election-results (unofficial, as of 2026-11-06)",
-2026,ID,senate,238342,401778,710724,"pushbuild/us-2026-election-results (unofficial, as of 2026-11-06)",independent ['ACHILLES'] counted as D
-2026,IN,house_contested,993821,924234,1934393,"pushbuild/us-2026-election-results (unofficial, as of 2026-11-06)",9 of 9 districts contested by both D and R
-2026,LA,senate,720111,745961,1466072,"pushbuild/us-2026-election-results (unofficial, as of 2026-11-06)",
-2026,MN,senate,1520571,1233465,2831418,"pushbuild/us-2026-election-results (unofficial, as of 2026-11-06)",
-2026,MO,house_contested,1008238,1022982,2091450,"pushbuild/us-2026-election-results (unofficial, as of 2026-11-06)",8 of 8 districts contested by both D and R; Kansas City election authority added to Jackson County; county rows dropped (county sum != state total in: U.S. Representative - District 5)
-2026,NC,senate,2467972,1643114,4203218,"pushbuild/us-2026-election-results (unofficial, as of 2026-11-06)",
-2026,NE,senate,331250,378244,754367,"pushbuild/us-2026-election-results (unofficial, as of 2026-11-06)",independent ['OSBORN'] counted as D
-2026,NM,senate,458756,266434,725190,"pushbuild/us-2026-election-results (unofficial, as of 2026-11-06)",
-2026,OH,senate,2301042,2077748,4601925,"pushbuild/us-2026-election-results (unofficial, as of 2026-11-06)",
-2026,OK,senate,439522,639860,1118730,"pushbuild/us-2026-election-results (unofficial, as of 2026-11-06)",
-2026,PA,governor,3012327,1908513,4985374,"pushbuild/us-2026-election-results (unofficial, as of 2026-11-06)",
-2026,SC,senate,1043712,951896,2040895,"pushbuild/us-2026-election-results (unofficial, as of 2026-11-06)",
-2026,SD,senate,120513,184589,305102,"pushbuild/us-2026-election-results (unofficial, as of 2026-11-06)",independent ['BENGS'] counted as D
-2026,TX,senate,5444982,4249373,9889704,"pushbuild/us-2026-election-results (unofficial, as of 2026-11-06)",
-2026,VA,senate,2198062,1380078,3587658,"pushbuild/us-2026-election-results (unofficial, as of 2026-11-06)",
-2026,VT,governor,283262,324094,618098,"pushbuild/us-2026-election-results (unofficial, as of 2026-11-06)",
-2026,WA,house_contested,1779277,1039496,2830836,"pushbuild/us-2026-election-results (unofficial, as of 2026-11-06)",10 of 10 districts contested by both D and R
+2026,AK,senate,144586,138127,288365,NYT results via mike10010100/elections-2026 (fetched 2026-11-26),"ranked-choice state, first-round votes; sum of counties"
+2026,AL,senate,759021,918207,1679267,NYT results via mike10010100/elections-2026 (fetched 2026-11-26),sum of counties
+2026,AR,senate,377112,481499,888142,NYT results via mike10010100/elections-2026 (fetched 2026-11-26),sum of counties
+2026,AZ,governor,1434846,1094368,2577410,NYT results via mike10010100/elections-2026 (fetched 2026-11-26),sum of counties
+2026,CA,governor,8727878,4565065,13292943,NYT results via mike10010100/elections-2026 (fetched 2026-11-26),sum of counties
+2026,CO,senate,1629480,942100,2693511,NYT results via mike10010100/elections-2026 (fetched 2026-11-26),sum of counties
+2026,CT,governor,772238,524271,1296509,NYT results via mike10010100/elections-2026 (fetched 2026-11-26),sum of counties
+2026,DE,senate,240590,137836,379754,NYT results via mike10010100/elections-2026 (fetched 2026-11-26),sum of counties
+2026,FL,senate,3975392,4211701,8281789,NYT results via mike10010100/elections-2026 (fetched 2026-11-26),sum of counties
+2026,GA,senate,2469128,1713604,4182732,NYT results via mike10010100/elections-2026 (fetched 2026-11-26),sum of counties
+2026,HI,governor,279447,105256,384703,NYT results via mike10010100/elections-2026 (fetched 2026-11-26),sum of counties
+2026,IA,senate,688608,631289,1363371,NYT results via mike10010100/elections-2026 (fetched 2026-11-26),sum of counties
+2026,ID,senate,239422,402983,713281,NYT results via mike10010100/elections-2026 (fetched 2026-11-26),independent ['ACHILLES'] counted as D; candidate-level statewide totals
+2026,IL,senate,2620567,1534227,4222184,NYT results via mike10010100/elections-2026 (fetched 2026-11-26),sum of counties
+2026,IN,house_contested,996764,926497,1939148,NYT results via mike10010100/elections-2026 (fetched 2026-11-26),9 of 9 districts contested by both D and R; sum of counties
+2026,KS,senate,571575,511366,1116781,NYT results via mike10010100/elections-2026 (fetched 2026-11-26),sum of counties
+2026,KY,senate,612346,784862,1427118,NYT results via mike10010100/elections-2026 (fetched 2026-11-26),sum of counties
+2026,LA,senate,720515,746467,1466982,NYT results via mike10010100/elections-2026 (fetched 2026-11-26),sum of counties
+2026,MA,senate,1718304,855955,2698238,NYT results via mike10010100/elections-2026 (fetched 2026-11-26),sum of counties
+2026,MD,governor,1470885,683657,2246871,NYT results via mike10010100/elections-2026 (fetched 2026-11-26),sum of counties
+2026,ME,senate,372935,332793,706090,NYT results via mike10010100/elections-2026 (fetched 2026-11-26),"ranked-choice state, first-round votes; sum of counties"
+2026,MI,senate,2520851,2181159,4798089,NYT results via mike10010100/elections-2026 (fetched 2026-11-26),sum of counties
+2026,MN,senate,1520840,1233464,2831786,NYT results via mike10010100/elections-2026 (fetched 2026-11-26),sum of counties
+2026,MO,house_contested,1008719,1023050,2091429,NYT results via mike10010100/elections-2026 (fetched 2026-11-26),8 of 8 districts contested by both D and R; sum of counties
+2026,MS,senate,480149,472114,972744,NYT results via mike10010100/elections-2026 (fetched 2026-11-26),sum of counties
+2026,MT,senate,59954,235551,489063,NYT results via mike10010100/elections-2026 (fetched 2026-11-26),sum of counties
+2026,NC,senate,2480590,1648870,4222291,NYT results via mike10010100/elections-2026 (fetched 2026-11-26),sum of counties
+2026,ND,house_contested,86087,134638,234970,NYT results via mike10010100/elections-2026 (fetched 2026-11-26),1 of 1 districts contested by both D and R; sum of counties
+2026,NE,senate,338509,382171,766701,NYT results via mike10010100/elections-2026 (fetched 2026-11-26),independent ['OSBORN'] counted as D; candidate-level statewide totals
+2026,NH,senate,356427,268705,637218,NYT results via mike10010100/elections-2026 (fetched 2026-11-26),sum of counties
+2026,NJ,senate,1873454,1038593,2990722,NYT results via mike10010100/elections-2026 (fetched 2026-11-26),sum of counties
+2026,NM,senate,459054,266522,725576,NYT results via mike10010100/elections-2026 (fetched 2026-11-26),sum of counties
+2026,NV,governor,563153,480615,1091581,NYT results via mike10010100/elections-2026 (fetched 2026-11-26),sum of counties
+2026,NY,governor,3673054,2458902,6145042,NYT results via mike10010100/elections-2026 (fetched 2026-11-26),sum of counties
+2026,OH,senate,2334468,2094370,4654182,NYT results via mike10010100/elections-2026 (fetched 2026-11-26),sum of counties
+2026,OK,senate,439514,639858,1118730,NYT results via mike10010100/elections-2026 (fetched 2026-11-26),sum of counties
+2026,OR,senate,1098032,733026,1893153,NYT results via mike10010100/elections-2026 (fetched 2026-11-26),sum of counties
+2026,PA,governor,3039770,1914348,5019125,NYT results via mike10010100/elections-2026 (fetched 2026-11-26),sum of counties
+2026,RI,senate,239967,105442,359646,NYT results via mike10010100/elections-2026 (fetched 2026-11-26),sum of counties
+2026,SC,senate,1043997,952191,2041487,NYT results via mike10010100/elections-2026 (fetched 2026-11-26),sum of counties
+2026,SD,senate,120513,184590,305103,NYT results via mike10010100/elections-2026 (fetched 2026-11-26),independent ['BENGS'] counted as D; candidate-level statewide totals
+2026,TN,senate,886983,1138458,2066890,NYT results via mike10010100/elections-2026 (fetched 2026-11-26),sum of counties
+2026,TX,senate,5447047,4250736,9888109,NYT results via mike10010100/elections-2026 (fetched 2026-11-26),sum of counties
+2026,UT,house_contested,491215,485365,1046847,NYT results via mike10010100/elections-2026 (fetched 2026-11-26),4 of 4 districts contested by both D and R; sum of counties
+2026,VA,senate,2234935,1391019,3635671,NYT results via mike10010100/elections-2026 (fetched 2026-11-26),sum of counties
+2026,VT,governor,141635,162043,309055,NYT results via mike10010100/elections-2026 (fetched 2026-11-26),sum of counties
+2026,WA,house_contested,2013733,1159990,3187581,NYT results via mike10010100/elections-2026 (fetched 2026-11-26),10 of 10 districts contested by both D and R; sum of counties
+2026,WI,governor,1440989,1227681,2668670,NYT results via mike10010100/elections-2026 (fetched 2026-11-26),sum of counties
+2026,WV,senate,173654,266766,457611,NYT results via mike10010100/elections-2026 (fetched 2026-11-26),sum of counties
+2026,WY,senate,65106,122175,188318,NYT results via mike10010100/elections-2026 (fetched 2026-11-26),sum of counties

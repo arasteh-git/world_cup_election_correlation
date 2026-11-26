@@ -57,6 +57,13 @@ pieces["host_metro"] = pieces.cbsa.isin(host_cbsas).astype(int)
 pieces["games_metro"] = pieces.cbsa.map(lambda c: metro_games.get(SHARED_HOST.get(c, c), 0)).astype(int)
 # Robustness check: San Jose only, as the Census geography alone would assign it.
 pieces["host_metro_excl_sf"] = (pieces.host_metro.astype(bool) & ~pieces.cbsa.isin(SHARED_HOST)).astype(int)
+# Units left out of every model (see decisions.md). Rows are kept and flagged so the cut is visible and reversible.
+EXCLUDE_STATES = {
+    "CT": "2026 results only available in Connecticut's old counties, not the current planning regions",
+    "DC": "no 2026 data, and no D-vs-R race in 2022",
+    "IN": "2022 results incomplete (MEDSL file covers only some counties)",
+}
+pieces["exclude_reason"] = pieces.state_abbr.map(EXCLUDE_STATES).fillna("")
 pieces = pieces.sort_values(["metro_rank", "piece_pop2024"], ascending=[True, False])
 pieces.to_csv(PROC / "metro_pieces.csv", index=False)
 
@@ -68,7 +75,8 @@ states["host_state"] = states.state_abbr.isin(venues.stadium_state).astype(int)
 states["games_state"] = states.state_abbr.map(st_games).fillna(0).astype(int)
 host_piece_states = set(pieces.loc[pieces.host_metro == 1, "state_abbr"])
 states["host_metro_in_state"] = states.state_abbr.isin(host_piece_states).astype(int)
+states["exclude_reason"] = states.state_abbr.map(EXCLUDE_STATES).fillna("")
 states.to_csv(PROC / "states.csv", index=False)
 
-print(f"{len(metros)} metros, {len(pieces)} metro-state pieces, {len(counties)} counties")
+print(f"{len(metros)} metros, {len(pieces)} metro-state pieces ({(pieces.exclude_reason == '').sum()} kept), {len(counties)} counties")
 print(f"host metros: {pieces[pieces.host_metro==1].cbsa.nunique()}, host pieces: {pieces.host_metro.sum()}, venue games: {venues.games.sum()}")

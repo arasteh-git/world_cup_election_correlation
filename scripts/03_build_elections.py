@@ -9,12 +9,14 @@ Inputs (all under data/raw/):
   results_2022/medsl_precinct/*/                                  MEDSL 2022 precinct returns, all states
   results_2022/ca_sos/csv-candidates.xlsx                         CA SoS statement of vote (MEDSL CA file is truncated)
   results_2022/openelections_tn/20221108__tn__general__county.csv  TN governor (missing from MEDSL TN file)
-  results_2026/us-2026-election-results/data/*.csv                 pushbuild, unofficial, as of 2026-11-06
+  results_2026/elections-2026/site_data/{county_shifts,overview}.json  NYT-derived county results, fetched 2026-11-26
+                                                                   (main 2026 source)
+  results_2026/us-2026-election-results/data/*.csv                 pushbuild, unofficial, as of 2026-11-06 (fallback)
   census_geo/ct_cou_to_cousub_crosswalk.xlsx, census_geo/2024_Gaz_counties_national.txt
   manual_2022/<st>.csv   optional, hand-collected; columns county,candidate,party,votes for the chosen 2022 race.
                          Replaces MEDSL for that state.
   manual_2026/<st>.csv   optional, hand-collected; same columns as the pushbuild files (state,level,county,contest,
-                         candidate,party,votes; level is "county" or "state"). Replaces pushbuild for that state.
+                         candidate,party,votes; level is "county" or "state"). Takes priority over both 2026 sources.
 Outputs (data/processed/):
   election_counties.csv   year, state, county_fips, race, dem_votes, rep_votes, total_votes, source, notes
   election_states.csv     same columns at state level
@@ -22,6 +24,7 @@ Outputs (data/processed/):
 """
 from pathlib import Path
 import glob
+import json
 import re
 import warnings
 import pandas as pd
@@ -243,16 +246,13 @@ RX = {
 EXCLUDE = re.compile(r"(STATE SENAT|STATE REP|STATE HOUSE|REGENT|LIEUTENANT|DELEGATE)", re.I)
 counties_per_state = gaz.groupby("USPS").size()
 
-rows_c, rows_s, cov = [], [], []
-for st in ALL:
-    manual = RAW / f"manual_2026/{st.lower()}.csv"
-    f = manual if manual.exists() else RAW / f"results_2026/us-2026-election-results/data/{st.lower()}.csv"
+def from_feed(st, f, src):
+    """Manual or pushbuild CSV (state,level,county,contest,candidate,party,votes) -> county rows, state rows, coverage."""
     intended = races_for(2026, st)[0]
-    rec = {"state_abbr": st, "race_2026": intended, "rcv": st in RCV}
+    rec = {"state_abbr": st, "race_2026": intended, "rcv": st in RCV, "source": src}
     if not f.exists():
-        cov.append({**rec, "county_rows": 0, "counties_matched": 0, "counties_in_state": counties_per_state.get(st, 0),
-                    "state_total": False, "source_note": "no file in pushbuild repo"})
-        continue
+        return None, None, {**rec, "county_rows": 0, "counties_matched": 0, "counties_in_state": counties_per_state.get(st, 0),
+                            "state_total": False, "source_note": "no file in pushbuild repo"}
     d = pd.read_csv(f, dtype=str, low_memory=False).drop_duplicates()
     d = d[~d.candidate.fillna("").str.strip().str.match(NON_CANDIDATE)]
     d["votes"] = pd.to_numeric(d.votes, errors="coerce").fillna(0)
@@ -273,8 +273,6 @@ for st in ALL:
         note = (note + "; Kansas City election authority added to Jackson County").strip("; ")
     if st in RCV:
         note = (note + "; ranked-choice state, first-round votes").strip("; ")
-    src = ("manual: data/raw/manual_2026/" + manual.name) if manual.exists() else \
-        "pushbuild/us-2026-election-results (unofficial, as of 2026-11-06)"
     xc = x[x.level == "county"].copy()
     xc["county_fips"] = [NAME2FIPS.get((st, norm_name(c)), EXTRA_UNITS.get((st, norm_name(c)))) for c in xc.county]
     unmatched = sorted(xc[xc.county_fips.isna()].county.dropna().astype(str).unique())
@@ -299,23 +297,110 @@ for st in ALL:
     no_dem = (not x.empty) and (x[x.dr == "D"].votes.sum() == 0)
     if no_dem:
         note = (note + "; no Democratic candidate in this race (decision needed)").strip("; ")
-    if not xc.empty:
-        g = collapse(xc, ["county_fips"]).assign(race=intended, source=src, notes=note, year=2026, state_abbr=st)
-        rows_c.append(g)
+    g = collapse(xc, ["county_fips"]).assign(race=intended, source=src, notes=note, year=2026, state_abbr=st) \
+        if not xc.empty else None
     xs = x[x.level == "state"]
-    if not xs.empty:
-        rows_s.append(collapse(xs, []).assign(race=intended, source=src, notes=note, year=2026, state_abbr=st))
-    cov.append({**rec, "county_rows": len(xc), "counties_matched": xc.county_fips.nunique(),
+    gs = collapse(xs, []).assign(race=intended, source=src, notes=note, year=2026, state_abbr=st) if not xs.empty else None
+    return g, gs, {**rec, "county_rows": len(xc), "counties_matched": xc.county_fips.nunique(),
                 "counties_in_state": counties_per_state.get(st, 0), "state_total": not xs.empty,
                 "dropped_counties": ";".join(sorted(bad_counties)), "no_democrat": no_dem,
-                "source_note": ("unmatched county names: " + ", ".join(unmatched))[:200] if unmatched else ""})
+                "source_note": ("unmatched county names: " + ", ".join(unmatched))[:200] if unmatched else ""}
+
+
+# NYT-derived county results (mike10010100/elections-2026, county_shifts.json). Shares are stored to 0.01 points
+# with total votes, so vote counts are reconstructed as share x total. "i" holds an independent's share.
+NYT_DIR = RAW / "results_2026/elections-2026/site_data"
+NYT_FIELD = {"senate": "s26", "governor": "g26", "house_contested": "h26"}
+NYT_SRC = "NYT results via mike10010100/elections-2026 (fetched 2026-11-26)"
+nyt = json.load(open(NYT_DIR / "county_shifts.json"))["counties"] if (NYT_DIR / "county_shifts.json").exists() else {}
+_ov = json.load(open(NYT_DIR / "overview.json")) if (NYT_DIR / "overview.json").exists() else {}
+nyt_house = _ov.get("house_races", [])
+NYT_STATEWIDE = {"senate": _ov.get("senate_races", []), "governor": _ov.get("governor_races", [])}
+VALID_FIPS = set(gaz.GEOID)
+
+
+def from_nyt(st):
+    intended = races_for(2026, st)[0]
+    field = NYT_FIELD[intended]
+    recs = [c for c in nyt.values() if c["state"] == st and field in c]
+    if not recs:
+        return None, None, None
+    note = ""
+    if intended == "house_contested":
+        races = [r for r in nyt_house if r.get("state") == st and not r.get("is_special")]
+        contested = [r for r in races if {"DEM", "GOP"} <= {c.get("party") for c in r.get("candidates", [])}]
+        if not races or len(contested) < len(races):
+            return None, None, None   # county House totals would include uncontested districts
+        note = f"{len(contested)} of {len(races)} districts contested by both D and R"
+    as_dem = (2026, st) in AS_DEM
+    if as_dem:
+        note = (note + f"; independent {AS_DEM[(2026, st)]} counted as D").strip("; ")
+    if st in RCV:
+        note = (note + "; ranked-choice state, first-round votes").strip("; ")
+    rows = []
+    for c in recs:
+        r = c[field]
+        dem_pct = r["d"] + (r.get("i") or 0 if as_dem else 0)
+        rows.append({"county_fips": c["fips"], "dem_votes": round(dem_pct / 100 * r["v"]),
+                     "rep_votes": round(r["r"] / 100 * r["v"]), "total_votes": r["v"],
+                     "pct_expected_vote": r.get("eevp")})
+    g = pd.DataFrame(rows)
+    gs = g[["dem_votes", "rep_votes", "total_votes"]].sum().to_frame().T
+    gs = gs.assign(race=intended, source=NYT_SRC, notes=(note + "; sum of counties").strip("; "), year=2026, state_abbr=st)
+    if as_dem:
+        # County "i" shares add up every independent on the ballot (ID: Achilles + Fleming; NE: Osborn + Marvin).
+        # Statewide, use candidate-level votes so only the named candidate counts as D.
+        race = [r for r in NYT_STATEWIDE[intended] if r.get("state") == st and not r.get("is_special")]
+        if race:
+            cands = race[0]["candidates"]
+            dem = sum(c["votes"] for c in cands if any(k in c["name"].upper() for k in AS_DEM[(2026, st)]))
+            rep_ = sum(c["votes"] for c in cands if c.get("party") == "GOP")
+            gs = pd.DataFrame([{"dem_votes": dem, "rep_votes": rep_, "total_votes": sum(c["votes"] for c in cands)}])
+            gs = gs.assign(race=intended, source=NYT_SRC, notes=(note + "; candidate-level statewide totals").strip("; "),
+                           year=2026, state_abbr=st)
+        n_ind = sum(1 for c in race[0]["candidates"] if c.get("party") == "IND") if race else 0
+        if n_ind > 1:
+            note = (note + "; county D share includes all independents, not only the named one").strip("; ")
+    min_eevp = g.pct_expected_vote.min()
+    g = g[g.county_fips.isin(VALID_FIPS)]   # Connecticut is reported in its old counties; those do not match
+    g = g.assign(race=intended, source=NYT_SRC, notes=note, year=2026, state_abbr=st)
+    cov_rec = {"state_abbr": st, "race_2026": intended, "rcv": st in RCV, "source": NYT_SRC,
+               "county_rows": len(g), "counties_matched": g.county_fips.nunique(),
+               "counties_in_state": counties_per_state.get(st, 0), "state_total": True,
+               "min_pct_expected_vote": min_eevp, "dropped_counties": "",
+               "no_democrat": bool(gs.dem_votes.iloc[0] == 0),
+               "source_note": "" if len(g) else "NYT counties do not match current county codes (CT planning regions)"}
+    return (g if len(g) else None), gs, cov_rec
+
+
+# Source priority for 2026: hand-collected file, then NYT-derived, then pushbuild.
+rows_c, rows_s, cov = [], [], []
+for st in ALL:
+    manual = RAW / f"manual_2026/{st.lower()}.csv"
+    if manual.exists():
+        g, gs, rec = from_feed(st, manual, "manual: data/raw/manual_2026/" + manual.name)
+    else:
+        g, gs, rec = from_nyt(st)
+        if rec is None or rec["counties_matched"] < rec["counties_in_state"]:
+            pg, pgs, prec = from_feed(st, RAW / f"results_2026/us-2026-election-results/data/{st.lower()}.csv",
+                                      "pushbuild/us-2026-election-results (unofficial, as of 2026-11-06)")
+            if rec is None or prec["counties_matched"] > rec["counties_matched"]:
+                g, rec = pg, prec
+                gs = gs if gs is not None else pgs
+    if g is not None:
+        rows_c.append(g)
+    if gs is not None:
+        rows_s.append(gs)
+    cov.append(rec)
 
 c26 = pd.concat(rows_c, ignore_index=True)
 s26 = pd.concat(rows_s, ignore_index=True)
 
-cols = ["year", "state_abbr", "county_fips", "race", "dem_votes", "rep_votes", "total_votes", "source", "notes"]
-counties = pd.concat([c22, c24, c26], ignore_index=True)[cols].sort_values(["year", "county_fips"])
-states = pd.concat([s22, s24, s26], ignore_index=True)[[c for c in cols if c != "county_fips"]].sort_values(["year", "state_abbr"])
+cols = ["year", "state_abbr", "county_fips", "race", "dem_votes", "rep_votes", "total_votes", "pct_expected_vote",
+        "source", "notes"]
+counties = pd.concat([c22, c24, c26], ignore_index=True).reindex(columns=cols).sort_values(["year", "county_fips"])
+states = pd.concat([s22, s24, s26], ignore_index=True).reindex(columns=[c for c in cols if c not in ("county_fips", "pct_expected_vote")])
+states = states.sort_values(["year", "state_abbr"])
 for df in (counties, states):
     df[["dem_votes", "rep_votes", "total_votes"]] = df[["dem_votes", "rep_votes", "total_votes"]].astype(int)
 counties.to_csv(PROC / "election_counties.csv", index=False)
