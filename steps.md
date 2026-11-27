@@ -32,11 +32,20 @@ We use these counts, not certified results (see `decisions.md`). Write "as of 20
    - Add `relative_margin_2024` as a control, since pieces far from their state's margin tend to move back toward it.
    - Rebuild the rest of state by subtracting all host pieces in the state, not just the current piece. This matters for CA (LA, SF, SJ) and TX (Dallas, Houston). If the host coefficient moves toward model A's, other hosts in the comparison group were hiding an effect.
    - Use `relative_swing_vs2022` as the outcome.
-4. **Robustness (step 3D)** on A and B, leave-one-host-metro-out first. With 12 host metros, one metro could drive the result.
-5. **Dose (C) and state level (F).**
-6. **VIFs** for model A. Report `host_metro`'s VIF, and the education pair's.
-7. **Side finding, only if you plan to mention it:** the Asian-share coefficient in model B (−0.42, precise). Check that it survives dropping the Bay Area pieces before writing about it.
-8. **Update `writeup.md` and the status line in `README.md`** with the new results and final grades.
+4. **Statewide effect or state confounding?** Model B can't see an effect that lifts a whole state, because it subtracts the state out. So model A's +4 has two explanations the current models can't separate: hosting moved the whole state, or host states shifted for unrelated reasons (candidates, races). Three checks:
+   - **Model A with a host-state indicator added.** A host state is a stadium state, or a state with at least 10% of a host metro: the `host_state_main` column in `states.csv` (see `decisions.md`). That's 11 states: the 9 with stadiums plus NY and KS. Merge it onto the piece table by `state_abbr`, then fit `margin_2026 ~ ... + host_metro + host_state_main`. `host_metro` is then identified mainly from the 13 non-host pieces in host states: Riverside, San Diego, Sacramento, Fresno (CA); Tampa, Orlando, Jacksonville (FL); San Antonio, Austin (TX); St. Louis (MO); Pittsburgh (PA); Portland's WA piece; Providence's MA piece. Philadelphia's DE and MD pieces and Boston's NH piece are host pieces in non-host states.
+     - The +4 moves onto `host_state_main` and `host_metro` drops to about 0: the shift is statewide. That fits either explanation, but rules out a local-only effect.
+     - `host_metro` stays positive: there is something local on top.
+   - **Robustness:** swap in `host_metro_in_state` (14 states, adds DE, NH and MD) and the stadium-only `host_state` (9 states).
+   - **Placebo with the host-state indicator.** Run the step-2 placebo with `host_state_main` added. If host states already shifted toward D from 2022 to 2024, before any games, unrelated state trends become the more likely explanation.
+   - **Model F (state level)** with `host_state_main`. It tests the statewide version directly, but it's weak: 11 host states out of 48, and each state's swing depends heavily on its own candidates.
+
+   In the write-up, a statewide effect needs a mechanism that reaches voters far from any stadium (Pensacola for Miami, El Paso for Houston). Say so when presenting it.
+5. **Robustness (step 3D)** on A and B, leave-one-host-metro-out first. With 12 host metros, one metro could drive the result.
+6. **Dose (C).**
+7. **VIFs** for model A. Report `host_metro`'s VIF, and the education pair's.
+8. **Side finding, only if you plan to mention it:** the Asian-share coefficient in model B (−0.42, precise). Check that it survives dropping the Bay Area pieces before writing about it.
+9. **Update `writeup.md` and the status line in `README.md`** with the new results and final grades.
 
 ## Files
 
@@ -47,7 +56,7 @@ We use these counts, not certified results (see `decisions.md`). Write "as of 20
 | `metro_pieces.csv` | metro-state piece (71) | `piece_id`, metro name and rank, population, land area, `pop_density_sqmi`, `share_of_metro_pop`, `host_metro`, `games_metro`, `stadium_in_piece`, `host_metro_excl_sf` |
 | `metro_counties.csv` | county in a top-50 metro (420) | county → `piece_id` crosswalk, county population, `stadium_in_county` |
 | `acs_pieces.csv` | piece | income, education and race shares (ACS 2020–2024) |
-| `states.csv`, `acs_states.csv` | state + DC | `host_state`, `games_state`, `host_metro_in_state`, ACS controls |
+| `states.csv`, `acs_states.csv` | state + DC | `host_state_main` (main), `host_metro_in_state`, `host_state` (stadium only), `games_state`, ACS controls |
 | `election_counties.csv` | county × year | `dem_votes`, `rep_votes`, `total_votes`, `pct_expected_vote` (2026 only), which race was used, source, notes |
 | `election_states.csv` | state × year | same, statewide |
 | `coverage_2026.csv` | state | the 2026 source used, county coverage, the least-counted county's share of expected vote |
@@ -108,7 +117,7 @@ Use weighted least squares with `weights = total_votes_2026`. Use heteroskedasti
 
 **E. Placebo:** run model A with `margin_2024` as the outcome and `margin_2022` as the baseline, before any games were played. Hosts were announced in June 2022, but nothing happened on the ground until 2026. A "host effect" here means host metros were already trending differently, and the main estimate is confounded by it.
 
-**F. State level (secondary):** the same structure as A, using `election_states.csv` and `acs_states.csv`, with `host_state` or `games_state`. That's 48 states, 9 of them hosts.
+**F. State level (secondary):** the same structure as A, using `election_states.csv` and `acs_states.csv`, with `host_state_main` (11 host states of 48). Use `host_metro_in_state` (14) and the stadium-only `host_state` (9) as robustness checks. `games_state` counts stadium-state games only.
 
 ## Step 4: report
 

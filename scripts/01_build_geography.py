@@ -75,6 +75,13 @@ states["host_state"] = states.state_abbr.isin(venues.stadium_state).astype(int)
 states["games_state"] = states.state_abbr.map(st_games).fillna(0).astype(int)
 host_piece_states = set(pieces.loc[pieces.host_metro == 1, "state_abbr"])
 states["host_metro_in_state"] = states.state_abbr.isin(host_piece_states).astype(int)
+# Main host-state definition (see decisions.md): a stadium state, or a state holding at least
+# MIN_HOST_SHARE of a host metro's population. Adds NY and KS; leaves out DE, NH and MD (each under 10%).
+MIN_HOST_SHARE = 0.10
+big_host_piece_states = set(pieces.loc[(pieces.host_metro == 1) & (pieces.share_of_metro_pop >= MIN_HOST_SHARE),
+                                       "state_abbr"])
+states["host_state_main"] = (states.host_state.astype(bool)
+                             | states.state_abbr.isin(big_host_piece_states)).astype(int)
 states["exclude_reason"] = states.state_abbr.map(EXCLUDE_STATES).fillna("")
 states.to_csv(PROC / "states.csv", index=False)
 

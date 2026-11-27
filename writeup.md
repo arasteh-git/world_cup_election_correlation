@@ -41,11 +41,18 @@ Positive numbers mean a shift toward Democrats. The two standard-error types gav
 
 ## Interpretation
 
-The two models disagree, and model B has the stronger design. Model A's gap most likely reflects which states the host metros are in: if Democrats did unusually well statewide in 2026 in host states, model A attributes that to hosting, while model B removes it. Within states, the data make an effect larger than about 2 points unlikely.
+The two models disagree. Model B compares each piece with the rest of its own state, and there the gap disappears: host metros did not shift relative to their states, and a local effect larger than about 2 points is unlikely.
 
-Current reading: **no robust evidence that hosting shifted the vote.**
+That leaves two explanations for model A's +4, which these models cannot separate:
 
-Two features of model B could bias it toward zero, and these are being tested:
+1. **Hosting moved the whole state**, for example through statewide media coverage. Model B subtracts the state, so it cannot detect this.
+2. **Host states shifted for unrelated reasons**, such as their candidates or races in 2026.
+
+The second needs no new mechanism. The first needs one that reaches voters far from any stadium. Tests that separate the two are in progress (see `steps.md`).
+
+Current reading: **no evidence of a local host effect; a statewide shift in host states, of unknown cause.**
+
+Two features of model B could also bias it toward zero, and these are being tested:
 
 1. **Other hosts sit in the comparison group.** The rest of California, compared with Los Angeles, includes the San Francisco and San Jose host pieces, and the rest of Texas, compared with Dallas, includes Houston. Any real host effect would then appear on both sides of the subtraction.
 2. **Statewide spillover is differenced out.** If hosting moved votes across the whole state, through media coverage for example, model B removes that by design. That would be a different mechanism from local contact.

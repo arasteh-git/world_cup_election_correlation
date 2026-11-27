@@ -37,6 +37,12 @@ Cost: 2.7% of the population, no hosts, six comparison units. The comparison gro
 
 When you add up games across metros, the venue's 6 matches appear twice, so the sum is 84 instead of 78. Use `data/reference/venues.csv` for the true total.
 
+**A host state is a stadium state, or a state that holds a large part of a host metro (you).** Kansans in the Kansas City suburbs were as exposed to the Arrowhead matches as Missourians, and New Yorkers to the MetLife matches. The column is `host_state_main` in `states.csv`. It covers 11 states: the 9 with a stadium (CA, FL, GA, MA, MO, NJ, PA, TX, WA) plus NY (64% of the New York metro) and KS (41% of Kansas City).
+
+Three states with small pieces of a host metro are left out: Delaware (9.3% of the Philadelphia metro), New Hampshire (9.1% of Boston) and Maryland (1.7% of Philadelphia). These are edges of their metros that few visitors would have reached. The rule, as coded in `01_build_geography.py` (`MIN_HOST_SHARE`), is: a non-stadium state counts if it holds at least 10% of a host metro's population. The cutoff sits in the gap between Kansas (41%) and Delaware (9.3%), so any value from 10% to 40% gives the same 11 states.
+
+Two alternative columns are kept for robustness checks: `host_metro_in_state` (14 states, adding DE, NH and MD) and `host_state` (the 9 stadium states only).
+
 **Not modeled (you).** Team base camps, which national teams played where, and fan festivals. These are too much work for a first pass.
 
 ## Outcome and baselines
