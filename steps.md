@@ -16,6 +16,28 @@ The 2026 source is New York Times results, collected by the `mike10010100/electi
 
 We use these counts, not certified results (see `decisions.md`). Write "as of 2026-11-26" on every 2026 result.
 
+## Progress (2026-11-27)
+
+**Done:** step 2 (the piece table in `sample.ipynb`) and models A and B from step 3, each with HC1 and state-clustered SEs. Results are in `writeup.md`.
+
+| Model | N (hosts) | Host effect | 95% CI (larger SE) | Grade |
+|---|---|---|---|---|
+| A. Overall | 64 (18) | +4.0 pts | −0.4 to +8.4 | suggestive |
+| B. Relative to state | 64 (18) | −1.6 pts | −5.2 to +1.9 | not supported |
+
+**Next, in order:**
+1. **Rerun model A on all 65 pieces.** It currently uses `metro_acs_results_rel`, which drops Rhode Island. Only model B needs that drop.
+2. **Placebo (model E).** `margin_2024 ~ margin_2022 + host_metro + controls`. A host "effect" here means model A is picking up an existing trend in host metros.
+3. **Model B variants:**
+   - Add `relative_margin_2024` as a control, since pieces far from their state's margin tend to move back toward it.
+   - Rebuild the rest of state by subtracting all host pieces in the state, not just the current piece. This matters for CA (LA, SF, SJ) and TX (Dallas, Houston). If the host coefficient moves toward model A's, other hosts in the comparison group were hiding an effect.
+   - Use `relative_swing_vs2022` as the outcome.
+4. **Robustness (step 3D)** on A and B, leave-one-host-metro-out first. With 12 host metros, one metro could drive the result.
+5. **Dose (C) and state level (F).**
+6. **VIFs** for model A. Report `host_metro`'s VIF, and the education pair's.
+7. **Side finding, only if you plan to mention it:** the Asian-share coefficient in model B (−0.42, precise). Check that it survives dropping the Bay Area pieces before writing about it.
+8. **Update `writeup.md` and the status line in `README.md`** with the new results and final grades.
+
 ## Files
 
 **Built by the scripts, in `data/processed/`:**

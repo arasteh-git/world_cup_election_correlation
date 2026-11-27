@@ -82,6 +82,17 @@ All controls come from the ACS 2020–2024 5-year estimates. For metro-state pie
 
 `pct_graduate_plus` is a subset of `pct_bachelors_plus`, so the two move together. With both in the model, read the graduate coefficient as the effect of more graduate degrees at a fixed bachelor's-or-higher share.
 
+## Standard errors
+
+**Both HC1 and state-clustered standard errors are reported for every model (you).** The coefficients are the same either way. Only the uncertainty around them changes.
+
+- **HC1** lets the size of the error differ across pieces, which is needed because small pieces miss by more than large ones. It assumes each piece's error is independent of the others.
+- **Clustered by state** also lets errors be correlated within a state. Pieces in the same state share a race, candidates and statewide mood. If the Texas Republican ran ahead everywhere in Texas, Dallas, Houston, San Antonio and Austin all miss in the same direction. HC1 would count them as four independent observations, and clustering counts them closer to one. When that correlation is real, clustered standard errors are larger, because there is less independent information than the row count suggests.
+
+Neither is clearly right for this sample, which is why both are reported. The sample has about 40 states, and most contain a single piece. Cluster-robust standard errors are unreliable with few, uneven clusters and tend to be biased downward. A clustered standard error smaller than the HC1 one is therefore read as noise in the cluster estimate, not as extra precision.
+
+**Rule:** each finding is graded on the larger of the two standard errors. If they differ by much, the write-up says so.
+
 ## Data sources and the fixes applied
 
 | Year | Source | Fixes |
