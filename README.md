@@ -44,6 +44,12 @@ python -m venv .venv
 
 Then run `analysis.ipynb`.
 
+The processed county and state vote counts are tracked in `data/processed/`, so the notebook runs without the raw downloads.
+
+## How I used AI tools
+
+I used Claude Code to help find sources, write the data-cleaning scripts and check their output against certified results. I set the research design, made the decisions recorded in `decisions.md`, and wrote and ran the analysis.
+
 ## Data sources
 
 - **2026 results:** New York Times county results, as collected by [mike10010100/elections-2026](https://github.com/mike10010100/elections-2026), counts as of 2026-11-26.

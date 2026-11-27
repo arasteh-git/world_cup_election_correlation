@@ -6,7 +6,7 @@
 
 Eleven U.S. stadiums hosted 78 matches of the 2026 World Cup in June and July 2026. Did the metro areas around them vote differently in the November 2026 midterms than comparable metros that did not host?
 
-The hypothesis is that contact with visiting fans and teams makes residents less receptive to nationalist politics, which would show up as a shift toward Democrats in host metros. A positive result would not separate that mechanism from others with the same sign, such as a backlash against immigration enforcement or security around the games.
+The outcome is the Democratic-minus-Republican margin, so a positive host effect means host places moved toward Democrats relative to comparable places. One possible channel is that contact with visiting fans and teams makes residents less receptive to nationalist politics. Others predict the same sign, such as a backlash against immigration enforcement or security around the games, and this design cannot tell them apart. The question here is only whether the vote moved.
 
 ## Data and design
 
@@ -67,4 +67,4 @@ Two features of model B could also bias it toward zero, and these are being test
 
 ## Still to run
 
-The placebo test (2024 on 2022, before any games), model B with the 2024 relative margin as a control, model B with all host pieces removed from the rest of state, the dose model (number of matches), the state-level model, and the robustness checks listed in [`steps.md`](steps.md).
+The placebo test (2024 on 2022, before any games), model A with a host-state indicator (to separate a statewide effect from a local one), model B with the 2024 relative margin as a control, model B with all host pieces removed from the rest of state, the dose model (number of matches), the state-level model, and the robustness checks listed in [`steps.md`](steps.md).
