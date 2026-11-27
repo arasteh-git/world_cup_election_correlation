@@ -24,7 +24,7 @@ Every choice and the reason for it is in [`decisions.md`](decisions.md).
 | `scripts/04_check_coverage.py` | share of each piece's population with results, by year |
 | `data/reference/venues.csv` | the 11 U.S. stadiums, their counties and match counts |
 | `data/processed/` | outputs of the scripts |
-| `sample.ipynb` | analysis: builds the piece table and runs the models |
+| `analysis.ipynb` | analysis: builds the piece table and runs the models |
 | `steps.md` | the analysis plan and what remains to be done |
 | `decisions.md` | decisions and reasons |
 | `writeup.md` | results so far |
@@ -42,7 +42,7 @@ python -m venv .venv
 .venv/bin/python scripts/04_check_coverage.py
 ```
 
-Then run `sample.ipynb`.
+Then run `analysis.ipynb`.
 
 ## Data sources
 

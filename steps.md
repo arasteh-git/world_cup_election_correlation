@@ -18,7 +18,7 @@ We use these counts, not certified results (see `decisions.md`). Write "as of 20
 
 ## Progress (2026-11-27)
 
-**Done:** step 2 (the piece table in `sample.ipynb`) and models A and B from step 3, each with HC1 and state-clustered SEs. Results are in `writeup.md`.
+**Done:** step 2 (the piece table in `analysis.ipynb`) and models A and B from step 3, each with HC1 and state-clustered SEs. Results are in `writeup.md`.
 
 | Model | N (hosts) | Host effect | 95% CI (larger SE) | Grade |
 |---|---|---|---|---|
